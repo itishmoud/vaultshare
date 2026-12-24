@@ -5,3 +5,9 @@ psycopg[binary]
 python-dotenv
 pytest
 httpx
+alembic
+argon2-cffi
+itsdangerous
+jinja2
+python-multipart
+email-validator

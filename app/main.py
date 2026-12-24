@@ -2,8 +2,10 @@ from fastapi import FastAPI, status
 from fastapi.responses import JSONResponse
 
 from app.db import check_db_connection
+from app.routes.auth import router as auth_router
 
 app = FastAPI(title="VaultShare")
+app.include_router(auth_router)
 
 
 @app.get("/health")
