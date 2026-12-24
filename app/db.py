@@ -18,7 +18,6 @@ engine = create_engine(
 
 
 def check_db_connection() -> bool:
-    """Verify database connectivity by executing SELECT 1."""
     try:
         with engine.connect() as connection:
             connection.execute(text("SELECT 1"))
