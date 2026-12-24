@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Reveal Secret - VaultShare{% endblock %}
+
+{% block content %}
+<h1>Reveal Secret Note</h1>
+<p>This secret can only be viewed once. Revealing it will permanently destroy it.</p>
+<form method="post" action="/s/{{ raw_token }}/reveal">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button type="submit">Reveal Secret</button>
+</form>
+{% endblock %}
