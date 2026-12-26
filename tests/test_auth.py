@@ -68,7 +68,7 @@ def test_register_me_and_logout_flow(client: TestClient) -> None:
         follow_redirects=False,
     )
     assert register_response.status_code == 303
-    assert register_response.headers["location"] == "/me"
+    assert register_response.headers["location"] == "/dashboard"
 
     me_response = client.get("/me")
     assert me_response.status_code == 200
@@ -132,7 +132,7 @@ def test_login_valid_and_invalid_credentials(client: TestClient) -> None:
         follow_redirects=False,
     )
     assert good_login.status_code == 303
-    assert good_login.headers["location"] == "/me"
+    assert good_login.headers["location"] == "/dashboard"
 
     me_response = client.get("/me")
     assert me_response.status_code == 200

@@ -106,7 +106,7 @@ def register_user(
         )
     db.refresh(user)
 
-    response = RedirectResponse(url="/me", status_code=status.HTTP_303_SEE_OTHER)
+    response = RedirectResponse(url="/dashboard", status_code=status.HTTP_303_SEE_OTHER)
     set_session_cookie(response, user.id)
     return response
 
@@ -137,7 +137,7 @@ def login_user(
             error="Invalid email or password.",
         )
 
-    response = RedirectResponse(url="/me", status_code=status.HTTP_303_SEE_OTHER)
+    response = RedirectResponse(url="/dashboard", status_code=status.HTTP_303_SEE_OTHER)
     set_session_cookie(response, user.id)
     return response
 
