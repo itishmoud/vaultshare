@@ -3,39 +3,43 @@
 {% block title %}Dashboard - VaultShare{% endblock %}
 
 {% block content %}
-<header>
-    <h1>VaultShare Dashboard</h1>
-    <p>Signed in as {{ user.email }}</p>
+<header class="card row-between">
+    <div>
+        <h1 style="margin-bottom: 0.2rem;">Dashboard</h1>
+        <p class="muted" style="margin: 0;">Signed in as {{ user.email }}</p>
+    </div>
     <form method="post" action="/logout">
         <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
-        <button type="submit">Log out</button>
+        <button type="submit" class="btn btn-secondary btn-sm">Log out</button>
     </form>
 </header>
 
-<section>
+<section class="card">
     <h2>Create a Secret Note</h2>
     {% if error %}
-    <p role="alert">{{ error }}</p>
+    <p class="alert" role="alert">{{ error }}</p>
     {% endif %}
     <form method="post" action="/notes">
         <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
-        <div>
+        <div class="field">
             <label for="plaintext">Secret</label>
-            <textarea id="plaintext" name="plaintext" rows="4" required></textarea>
+            <textarea id="plaintext" name="plaintext" rows="4" required placeholder="Paste a secret, credential, or private note..."></textarea>
         </div>
-        <div>
-            <button type="button" id="check-sensitivity-btn">Check Sensitivity</button>
+        <div class="field">
+            <button type="button" id="check-sensitivity-btn" class="btn btn-secondary btn-sm">Check Sensitivity</button>
         </div>
-        <div id="sensitivity-advisory" hidden>
-            <strong id="advisory-badge"></strong>
-            <span id="advisory-confidence"></span>
-            <p id="advisory-message"></p>
-            <p>
-                Suggested expiry: <strong id="advisory-expiry"></strong>
-                <button type="button" id="apply-expiry-btn">Apply suggestion</button>
-            </p>
+        <div id="sensitivity-advisory" class="advisory" hidden>
+            <div class="advisory-header">
+                <span id="advisory-badge" class="badge"></span>
+                <span id="advisory-confidence" class="muted"></span>
+            </div>
+            <p id="advisory-message" style="margin: 0.35rem 0;"></p>
+            <div class="actions">
+                <span class="muted">Suggested expiry: <strong id="advisory-expiry" style="color: var(--text);"></strong></span>
+                <button type="button" id="apply-expiry-btn" class="btn btn-secondary btn-sm">Apply suggestion</button>
+            </div>
         </div>
-        <div>
+        <div class="field">
             <label for="expiry">Expires in</label>
             <select id="expiry" name="expiry" required>
                 <option value="10m">10 minutes</option>
@@ -44,48 +48,70 @@
                 <option value="7d">7 days</option>
             </select>
         </div>
-        <button type="submit">Create Secret Link</button>
+        <button type="submit" class="btn btn-primary">Create Secret Link</button>
     </form>
 </section>
 
-<section>
+<section class="card">
     <h2>Your Notes</h2>
     {% if notes %}
-    <table>
-        <thead>
-            <tr>
-                <th>ID</th>
-                <th>Created</th>
-                <th>Expires</th>
-                <th>Status</th>
-                <th>Sensitivity</th>
-                <th>Action</th>
-            </tr>
-        </thead>
-        <tbody>
-            {% for note in notes %}
-            <tr>
-                <td>{{ note.id }}</td>
-                <td>{{ note.created_at.strftime("%Y-%m-%d %H:%M:%S UTC") }}</td>
-                <td>{{ note.expires_at.strftime("%Y-%m-%d %H:%M:%S UTC") }}</td>
-                <td><span>{{ note.status }}</span></td>
-                <td>{{ note.sensitivity_label or "-" }}</td>
-                <td>
-                    {% if note.status == "Active" %}
-                    <form method="post" action="/notes/{{ note.id }}/revoke">
-                        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
-                        <button type="submit">Revoke</button>
-                    </form>
-                    {% else %}
-                    -
-                    {% endif %}
-                </td>
-            </tr>
-            {% endfor %}
-        </tbody>
-    </table>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Created</th>
+                    <th>Expires</th>
+                    <th>Status</th>
+                    <th>Sensitivity</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for note in notes %}
+                <tr>
+                    <td class="mono">{{ note.id[:8] }}</td>
+                    <td>{{ note.created_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
+                    <td>{{ note.expires_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
+                    <td>
+                        {% if note.status == "Active" %}
+                        <span class="badge badge-active">Active</span>
+                        {% elif note.status == "Revealed" %}
+                        <span class="badge badge-revealed">Revealed</span>
+                        {% elif note.status == "Revoked" %}
+                        <span class="badge badge-revoked">Revoked</span>
+                        {% else %}
+                        <span class="badge badge-expired">Expired</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if note.sensitivity_label == "high_sensitivity" %}
+                        <span class="badge badge-high" data-sensitivity="high_sensitivity">High</span>
+                        {% elif note.sensitivity_label == "medium_sensitivity" %}
+                        <span class="badge badge-medium" data-sensitivity="medium_sensitivity">Medium</span>
+                        {% elif note.sensitivity_label == "low_sensitivity" %}
+                        <span class="badge badge-low" data-sensitivity="low_sensitivity">Low</span>
+                        {% else %}
+                        <span class="muted">-</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if note.status == "Active" %}
+                        <form method="post" action="/notes/{{ note.id }}/revoke">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                            <button type="submit" class="btn btn-danger btn-sm">Revoke</button>
+                        </form>
+                        {% else %}
+                        <span class="muted">-</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
     {% else %}
-    <p>No secret notes created yet.</p>
+    <p class="muted">No secret notes created yet.</p>
     {% endif %}
 </section>
 
@@ -104,6 +130,12 @@ const labelTitles = {
     high_sensitivity: "High Sensitivity",
     medium_sensitivity: "Medium Sensitivity",
     low_sensitivity: "Low Sensitivity"
+};
+
+const labelClasses = {
+    high_sensitivity: "badge badge-high",
+    medium_sensitivity: "badge badge-medium",
+    low_sensitivity: "badge badge-low"
 };
 
 let debounceTimer = null;
@@ -126,7 +158,8 @@ async function runSensitivityCheck() {
         }
         const result = await response.json();
         advisoryBadge.textContent = labelTitles[result.label] || result.label;
-        advisoryConfidence.textContent = `(${Math.round(result.confidence * 100)}% confidence)`;
+        advisoryBadge.className = labelClasses[result.label] || "badge";
+        advisoryConfidence.textContent = `${Math.round(result.confidence * 100)}% confidence`;
         advisoryMessage.textContent = result.advisory_message;
         advisoryExpiry.textContent = result.suggested_expiry;
         latestSuggestedExpiry = result.suggested_expiry;

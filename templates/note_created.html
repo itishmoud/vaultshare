@@ -3,24 +3,33 @@
 {% block title %}Secret Link Created - VaultShare{% endblock %}
 
 {% block content %}
-<h1>Secret Link Created</h1>
-<p>Copy this one-time link now. It will not be shown again.</p>
-<div>
-    <input id="share-url" type="text" value="{{ share_url }}" readonly>
-    <button type="button" id="copy-button">Copy Link</button>
-</div>
-<p>Link path: <code>{{ share_path }}</code></p>
-<p>Expires at: {{ expires_at.strftime("%Y-%m-%d %H:%M:%S UTC") }}</p>
-<p><a href="/dashboard">Back to dashboard</a></p>
+<section class="card">
+    <h1>Secret Link Created</h1>
+    <p class="muted">Copy this one-time link now. The raw link token is never stored and will not be shown again.</p>
+    <div class="copy-group">
+        <input id="share-url" class="mono" type="text" value="{{ share_url }}" readonly>
+        <button type="button" id="copy-button" class="btn btn-primary">Copy Link</button>
+    </div>
+    <p class="muted">Path: <code class="mono">{{ share_path }}</code></p>
+    <p class="muted">Expires at: {{ expires_at.strftime("%Y-%m-%d %H:%M:%S UTC") }}</p>
+    <div class="actions" style="margin-top: 1.25rem;">
+        <a href="/dashboard" class="btn btn-secondary">Back to dashboard</a>
+    </div>
+</section>
 <script>
 document.getElementById("copy-button").addEventListener("click", function () {
     const input = document.getElementById("share-url");
+    const button = document.getElementById("copy-button");
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(input.value);
     } else {
         input.select();
         document.execCommand("copy");
     }
+    button.textContent = "Copied";
+    setTimeout(function () {
+        button.textContent = "Copy Link";
+    }, 1500);
 });
 </script>
 {% endblock %}

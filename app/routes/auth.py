@@ -20,6 +20,7 @@ from app.auth import (
 )
 from app.db import get_db
 from app.models import User
+from app.ratelimit import enforce_rate_limit
 
 router = APIRouter()
 templates = Jinja2Templates(
@@ -57,6 +58,7 @@ def register_user(
     csrf_token: str | None = Form(None),
     db: Session = Depends(get_db),
 ) -> Response:
+    enforce_rate_limit(request, "register")
     validate_csrf_token(request, csrf_token)
 
     try:
@@ -122,6 +124,7 @@ def login_user(
     csrf_token: str | None = Form(None),
     db: Session = Depends(get_db),
 ) -> Response:
+    enforce_rate_limit(request, "login")
     validate_csrf_token(request, csrf_token)
 
     normalized_email = email.strip().lower()

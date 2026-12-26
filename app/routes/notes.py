@@ -18,6 +18,7 @@ from app.classifier import classify_text
 from app.crypto import decrypt_secret, encrypt_secret, generate_share_token, hash_token
 from app.db import get_db
 from app.models import AuditEvent, Note, User, utc_now
+from app.ratelimit import enforce_rate_limit
 
 router = APIRouter()
 templates = Jinja2Templates(
@@ -285,6 +286,7 @@ def reveal_note(
     csrf_token: str | None = Form(None),
     db: Session = Depends(get_db),
 ) -> HTMLResponse:
+    enforce_rate_limit(request, "reveal")
     validate_csrf_token(request, csrf_token)
 
     token_hash = hash_token(raw_token)
