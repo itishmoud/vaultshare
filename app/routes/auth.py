@@ -33,12 +33,13 @@ def render_auth_template(
     template_name: str,
     status_code: int = status.HTTP_200_OK,
     error: str | None = None,
+    email: str = "",
 ) -> HTMLResponse:
     csrf_token = get_or_create_csrf_token(request)
     response = templates.TemplateResponse(
         request=request,
         name=template_name,
-        context={"csrf_token": csrf_token, "error": error},
+        context={"csrf_token": csrf_token, "error": error, "email": email},
         status_code=status_code,
     )
     set_csrf_cookie(response, csrf_token)
@@ -135,6 +136,7 @@ def login_user(
             "login.html",
             status_code=status.HTTP_401_UNAUTHORIZED,
             error="Invalid email or password.",
+            email=email.strip(),
         )
 
     response = RedirectResponse(url="/dashboard", status_code=status.HTTP_303_SEE_OTHER)

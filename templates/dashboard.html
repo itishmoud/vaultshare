@@ -71,8 +71,8 @@
                 {% for note in notes %}
                 <tr>
                     <td class="mono">{{ note.id[:8] }}</td>
-                    <td>{{ note.created_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
-                    <td>{{ note.expires_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
+                    <td class="nowrap">{{ note.created_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
+                    <td class="nowrap">{{ note.expires_at.strftime("%Y-%m-%d %H:%M UTC") }}</td>
                     <td>
                         {% if note.status == "Active" %}
                         <span class="badge badge-active">Active</span>
@@ -140,20 +140,44 @@ const labelClasses = {
 
 let debounceTimer = null;
 let latestSuggestedExpiry = null;
+let activeController = null;
+let lastClassifiedText = null;
 
-async function runSensitivityCheck() {
+async function runSensitivityCheck(force) {
+    clearTimeout(debounceTimer);
+    debounceTimer = null;
     const text = textarea.value.trim();
     if (!text) {
+        if (activeController) {
+            activeController.abort();
+            activeController = null;
+        }
+        lastClassifiedText = null;
         advisoryBox.hidden = true;
+        checkButton.disabled = false;
+        checkButton.textContent = "Check Sensitivity";
         return;
     }
+    if (!force && text === lastClassifiedText) {
+        return;
+    }
+    if (activeController) {
+        activeController.abort();
+    }
+    const controller = new AbortController();
+    activeController = controller;
+    lastClassifiedText = text;
+    checkButton.disabled = true;
+    checkButton.textContent = "Checking...";
     try {
         const response = await fetch("/api/classify", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text })
+            body: JSON.stringify({ text }),
+            signal: controller.signal
         });
         if (!response.ok) {
+            lastClassifiedText = null;
             return;
         }
         const result = await response.json();
@@ -164,18 +188,28 @@ async function runSensitivityCheck() {
         advisoryExpiry.textContent = result.suggested_expiry;
         latestSuggestedExpiry = result.suggested_expiry;
         advisoryBox.hidden = false;
-    } catch (_) {
+    } catch (err) {
+        if (!err || err.name !== "AbortError") {
+            lastClassifiedText = null;
+        }
+    } finally {
+        if (activeController === controller) {
+            activeController = null;
+            checkButton.disabled = false;
+            checkButton.textContent = "Check Sensitivity";
+        }
     }
 }
 
 textarea.addEventListener("input", function () {
     clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(runSensitivityCheck, 350);
+    debounceTimer = setTimeout(function () {
+        runSensitivityCheck(false);
+    }, 350);
 });
 
 checkButton.addEventListener("click", function () {
-    clearTimeout(debounceTimer);
-    runSensitivityCheck();
+    runSensitivityCheck(true);
 });
 
 applyExpiryButton.addEventListener("click", function () {

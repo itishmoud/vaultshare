@@ -26,7 +26,7 @@ DOCS_CSP = (
 )
 
 DOCS_PATHS = {"/docs", "/docs/oauth2-redirect", "/redoc", "/openapi.json"}
-NO_STORE_PREFIXES = ("/dashboard", "/notes", "/me", "/s/", "/api/")
+NO_STORE_PREFIXES = ("/dashboard", "/notes", "/me", "/s/", "/api/", "/login", "/register")
 
 
 class SecurityHeadersMiddleware(BaseHTTPMiddleware):

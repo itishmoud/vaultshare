@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.auth import (
     get_current_user,
+    get_optional_current_user,
     get_or_create_csrf_token,
     set_csrf_cookie,
     validate_csrf_token,
@@ -131,9 +132,16 @@ def classify_secret_text(
 @router.get("/dashboard", response_class=HTMLResponse)
 def dashboard_page(
     request: Request,
-    current_user: User = Depends(get_current_user),
+    current_user: User | None = Depends(get_optional_current_user),
     db: Session = Depends(get_db),
-) -> HTMLResponse:
+) -> Response:
+    if current_user is None:
+        if "text/html" in request.headers.get("accept", "").lower():
+            return RedirectResponse(url="/login", status_code=status.HTTP_303_SEE_OTHER)
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Not authenticated",
+        )
     return render_dashboard(request, db, current_user)
 
 

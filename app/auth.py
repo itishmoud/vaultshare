@@ -130,23 +130,22 @@ def validate_csrf_token(request: Request, submitted_token: str | None) -> None:
         )
 
 
-def get_current_user(
+def get_optional_current_user(
     request: Request,
     db: Session = Depends(get_db),
-) -> User:
+) -> User | None:
     session_token = request.cookies.get(SESSION_COOKIE_NAME)
     if not session_token:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Not authenticated",
-        )
+        return None
     user_id = read_session_token(session_token)
     if not user_id:
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Not authenticated",
-        )
-    user = db.get(User, user_id)
+        return None
+    return db.get(User, user_id)
+
+
+def get_current_user(
+    user: User | None = Depends(get_optional_current_user),
+) -> User:
     if user is None:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

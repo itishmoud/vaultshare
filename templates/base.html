@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}VaultShare{% endblock %}</title>
+    <link rel="icon" href="/favicon.ico" type="image/svg+xml">
     <style>
         :root {
             --bg: #0f172a;
@@ -255,6 +256,13 @@
             display: flex;
             gap: 0.6rem;
             margin: 1rem 0;
+        }
+        .copy-group .btn {
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .nowrap {
+            white-space: nowrap;
         }
         .table-wrap {
             overflow-x: auto;

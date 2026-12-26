@@ -85,6 +85,51 @@ def test_security_headers_present_on_health_and_login(
         == "max-age=31536000; includeSubDomains"
     )
 
+    for auth_path in ("/login", "/register"):
+        auth_response = client.get(auth_path)
+        assert auth_response.status_code == 200
+        assert auth_response.headers.get("cache-control") == "no-store"
+
+    favicon_response = client.get("/favicon.ico")
+    assert favicon_response.status_code == 200
+    assert "image/svg+xml" in favicon_response.headers.get("content-type", "")
+
+
+def test_unauthenticated_dashboard_redirects_browsers_and_rejects_api(
+    client: TestClient,
+) -> None:
+    browser_response = client.get(
+        "/dashboard",
+        headers={"Accept": "text/html,application/xhtml+xml"},
+        follow_redirects=False,
+    )
+    assert browser_response.status_code == 303
+    assert browser_response.headers["location"] == "/login"
+
+    api_response = client.get(
+        "/dashboard",
+        headers={"Accept": "application/json"},
+        follow_redirects=False,
+    )
+    assert api_response.status_code == 401
+
+
+def test_failed_login_preserves_submitted_email(client: TestClient) -> None:
+    login_page = client.get("/login")
+    csrf_token = extract_csrf_token(login_page.text)
+
+    failed = client.post(
+        "/login",
+        data={
+            "email": "remember.me@example.com",
+            "password": "wrong-password",
+            "csrf_token": csrf_token,
+        },
+        follow_redirects=False,
+    )
+    assert failed.status_code == 401
+    assert 'value="remember.me@example.com"' in failed.text
+
 
 def test_root_redirect_and_authenticated_no_store_header(client: TestClient) -> None:
     guest_root = client.get("/", follow_redirects=False)
