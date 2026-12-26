@@ -12,3 +12,5 @@ jinja2
 python-multipart
 email-validator
 cryptography
+scikit-learn
+joblib

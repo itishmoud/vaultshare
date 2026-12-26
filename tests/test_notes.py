@@ -88,7 +88,6 @@ def create_note(
     client: TestClient,
     plaintext: str,
     expiry: str = "1h",
-    sensitivity_label: str = "",
 ) -> str:
     dashboard = client.get("/dashboard")
     assert dashboard.status_code == 200
@@ -98,7 +97,6 @@ def create_note(
         data={
             "plaintext": plaintext,
             "expiry": expiry,
-            "sensitivity_label": sensitivity_label,
             "csrf_token": csrf_token,
         },
         follow_redirects=False,
@@ -128,7 +126,7 @@ def test_create_note_and_get_does_not_consume(
     db_session_factory: sessionmaker[Session],
 ) -> None:
     register_user(client, "creator@example.com", "strong-password-123")
-    raw_token = create_note(client, "launch-code-42", expiry="1h", sensitivity_label="Internal")
+    raw_token = create_note(client, "launch-code-42", expiry="1h")
 
     with db_session_factory() as db:
         note = db.scalar(select(Note).where(Note.token_hash == hash_token(raw_token)))
@@ -137,7 +135,8 @@ def test_create_note_and_get_does_not_consume(
         assert "launch-code-42" not in note.encrypted_payload
         assert "launch-code-42" not in note.wrapped_dek
         assert note.revealed_at is None
-        assert note.sensitivity_label == "Internal"
+        assert note.sensitivity_label in {"high_sensitivity", "medium_sensitivity", "low_sensitivity"}
+        stored_label = note.sensitivity_label
         created_events = db.scalars(
             select(AuditEvent).where(
                 AuditEvent.note_id == note.id,
@@ -149,7 +148,7 @@ def test_create_note_and_get_does_not_consume(
     dashboard = client.get("/dashboard")
     assert dashboard.status_code == 200
     assert "Active" in dashboard.text
-    assert "Internal" in dashboard.text
+    assert stored_label in dashboard.text
 
     with TestClient(app) as public_client:
         first_get = public_client.get(f"/s/{raw_token}")

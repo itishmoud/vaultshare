@@ -1,0 +1,54 @@
+{
+  "dataset_size": 900,
+  "train_size": 720,
+  "test_size": 180,
+  "random_state": 42,
+  "regex_baseline": {
+    "accuracy": 0.9333,
+    "macro_f1": 0.9346,
+    "per_class": {
+      "high_sensitivity": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "support": 60
+      },
+      "medium_sensitivity": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "support": 60
+      },
+      "low_sensitivity": {
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1": 0.9091,
+        "support": 60
+      }
+    }
+  },
+  "ml_pipeline": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "high_sensitivity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 60
+      },
+      "medium_sensitivity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 60
+      },
+      "low_sensitivity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 60
+      }
+    }
+  }
+}

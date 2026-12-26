@@ -1,0 +1,1140 @@
+text,label
+2FA emergency recovery code: 7849-5046,medium_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+"SECRET_KEY=8dab31f003d31398dc4728e35fd8c342
+REPO_TOKEN=hook_sec_6JgCggbCqDGvhIvnyAuBwdx5mlkr",high_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_wsgaI1uTwWGxOnx3
+SYNTHETIC_KEY_iUhK4OlR5eHvS9mS
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+Locker passcode: 630331,medium_sensitivity
+Reach me on my mobile +1-555-0145 or alex.lee6@example.net,medium_sensitivity
+SERVICE_API_KEY=api_live_rVpOBA8QLlnzaOxCiki2hsjnziZvORqjQ,high_sensitivity
+"Pick up oatmeal, tomatoes, spinach, coffee beans, paper towels on the way home.",low_sensitivity
+Reminder: onboarding kickoff on Friday at 10:30 AM in Main Conference Room.,low_sensitivity
+2FA emergency recovery code: 2547-8106,medium_sensitivity
+Reach me on my mobile +1-555-0125 or riley.chen51@example.net,medium_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_x9T6VSCJbVBDgtiN
+SYNTHETIC_KEY_fIm6KfyZG0VdEzTZ
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_nWLtBPFX7TOrPMf7
+SYNTHETIC_KEY_otYjc9LVC2JSxyjQ
+-----END EC PRIVATE KEY-----",high_sensitivity
+Please bring your notes to the design review meeting Friday at 9:00 AM.,low_sensitivity
+Candidate phone number: +1-555-0127 (jamie.chen15@example.net),medium_sensitivity
+Locker passcode: 529222,medium_sensitivity
+aws_access_key_id = AKIXZKAMUGYSM8T2SA5B aws_secret_access_key = xxUweoOgKUivuNZQ8DliS6cmX2ttyYDcOr1cOqXB,high_sensitivity
+X-API-Key: L0oXYMr-_IZh3iwYLbqiAheCxLCoNU6QtPb_2BgTC5,high_sensitivity
+Locker passcode: 7826,medium_sensitivity
+SSH bastion IP 192.0.2.227 hostname jenkins-ci.intranet.example,medium_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+Guest WiFi password: Quartz@3978falcon,medium_sensitivity
+Connect to staging server at 192.0.2.29 on port 22,medium_sensitivity
+Emergency contact email riley.lee60@example.com and cell +1-555-0184,medium_sensitivity
+2FA emergency recovery code: 9872-6698,medium_sensitivity
+DB connection string: mongodb+srv://analytics:gR0OVSnBovCzfAPxj5eZ@db.prod.example.net/vaultshare?retryWrites=true,high_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+2FA emergency recovery code: 7447-7834,medium_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+Reach me on my mobile +1-555-0146 or taylor.chen35@example.com,medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_1C15Ii6HKCU2ANH4
+SYNTHETIC_KEY_DoftzjaGVirHQEUs
+-----END EC PRIVATE KEY-----",high_sensitivity
+Account restore codes: 1691-9534 3001-5150,medium_sensitivity
+"ENCRYPTION_KEY=fc0a1e38778f2e7619ba7978d967dd28
+HOOK_SECRET=mail_key_EUXGQaNQXwR2P1UyTuCcPk3kU0ql",high_sensitivity
+Authorization: Bearer 4Y2lASdzvModSRklls9ZB4SEzWNyglTgx-G9IHydW-aEHzT_,high_sensitivity
+"Shopping list: olive oil, sourdough bread, tomatoes.",low_sensitivity
+Account restore codes: 7944-8885 7782-6463 3264-5028,medium_sensitivity
+Please bring your notes to the architecture walkthrough meeting Thursday at 2:30 PM.,low_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_kLDFedR92Sw4gIQx
+SYNTHETIC_KEY_ZcAFaJh1EaJ6dNnR
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"Grocery run tonight: buy olive oil, milk, coffee beans, tomatoes, paper towels, sourdough bread.",low_sensitivity
+"Pick up paper towels, coffee beans, apples, pasta, olive oil on the way home.",low_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+SERVICE_API_KEY=vsk_test_55C9KrJmdA8KDxhlwXd0rIqW5Qm3JauMrAoM,high_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+DATABASE_URL=postgres://dbowner:on1M4yRPW2CbDvCkVLhgY@db.prod.example.net:6379/vaultshare?sslmode=require,high_sensitivity
+DATABASE_URL=postgresql://appuser:BEmLtST18iwItCqp@db.prod.example.net:5432/payments?sslmode=require,high_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJGZjQVTsNpqUtTDLH_r5uxjV2VZOY-aO1pza.EwO0KCnNIhrX7v5qZFJQQvHexP9ioDhJs3tB-f3,high_sensitivity
+Locker passcode: 4030,medium_sensitivity
+redis://:A0qJM5METEY2osmhCX@pg-01.internal.example:27017/0,high_sensitivity
+Internal jump host: bastion-01.corp.internal (192.0.2.61:8080),medium_sensitivity
+Team onboarding kickoff moved to Wednesday at 9:00 AM.,low_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+Please bring your notes to the design review meeting Monday at 9:00 AM.,low_sensitivity
+aws_access_key_id = AKIXJ6LILB7ZWDC5PSSC aws_secret_access_key = A9rpPwqdGY2QDMBWgNO4TtNhH7FpHxMJ9GW2VLs9,high_sensitivity
+Connect to staging server at 203.0.113.223 on port 8443,medium_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJUmniDQoih6nO4tRje5EaxIR5gWnjg.SkTT4H5L9LvC1MQnCl1CuM7Z1msXDfLYidV,high_sensitivity
+"Shopping list: pasta, coffee beans, tomatoes.",low_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+Internal jump host: metrics-node.corp.local (192.0.2.109:22),medium_sensitivity
+X-API-Key: 9gVvTmEKCkvjdSOh0gsG1j6bBjPo4y40hkhg,high_sensitivity
+"Draft blog post outline: introduction, benchmarks, takeaways.",low_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1wXhf9Fa292xu54KrlWGzWiHB8cw3XDhHua.nLuNqJpENxFnSx2rliKogrpByj9jZlF_2HUYtJKzSd,high_sensitivity
+"Grocery run tonight: buy spinach, eggs, apples, coffee beans, paper towels, pasta.",low_sensitivity
+Alarm keypad code is 4199,medium_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+Staging portal password is Summit$191cobalt,medium_sensitivity
+"Grocery run tonight: buy spinach, coffee beans, sourdough bread, milk, yogurt.",low_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_biWA6srlTaHecDtC
+SYNTHETIC_KEY_uxZZiiNVPjTfMMy3
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_X8A3iKfmD19e7Ufz
+SYNTHETIC_KEY_4zISUilxIcZZsICb
+-----END RSA PRIVATE KEY-----",high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJk3u5dGCQuGhJyyEtHH41981T1JFYRJBw.32XwBN46mx7_mxmLv66GarPPz_TrdKbT,high_sensitivity
+Please bring your notes to the quarterly retrospective meeting Thursday at 1:00 PM.,low_sensitivity
+Reminder: quarterly retrospective on tomorrow at 1:00 PM in Room B.,low_sensitivity
+"Backup verification codes: 8906-3394, 5468-6243, 8941-6147, 9786-4277",medium_sensitivity
+Return library books before the end of the month.,low_sensitivity
+Private endpoint: https://staging-db.vpc.local:22/admin,medium_sensitivity
+Shared test account creds: user=qa_tester password=Maple!8055quartz,medium_sensitivity
+"Grocery run tonight: buy coffee beans, oatmeal, pasta.",low_sensitivity
+"SECRET_KEY=0723a0bdf6216b15e2cc2f280a7ba26a
+BILLING_API_KEY=mail_key_fgUKx7tirfILLWQ0OsGFUsd37EgE",high_sensitivity
+"Shopping list: paper towels, apples, olive oil, sourdough bread.",low_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+aws_access_key_id = ASIXGQEXIH1XDPZF761H aws_secret_access_key = pD3hiHSfQ25VLNxSTxNI1YnhffT6Uhw07JadH08t,high_sensitivity
+Shared test account creds: user=qa_tester password=Cobalt#6961maple,medium_sensitivity
+"Pick up tomatoes, coffee beans, milk on the way home.",low_sensitivity
+Voicemail PIN: 6891,medium_sensitivity
+Team quarterly retrospective moved to Wednesday at 9:00 AM.,low_sensitivity
+client_secret=A4xLDhdOLNEmhRHA3j_v_5_j3lfv_udCnXKkYXiBBBEaI,high_sensitivity
+"Grocery run tonight: buy spinach, coffee beans, tomatoes, olive oil, sourdough bread.",low_sensitivity
+"Grocery run tonight: buy sourdough bread, oatmeal, tomatoes, spinach, yogurt, apples.",low_sensitivity
+Authorization: Bearer Q_M85NUG1J5VEqpOXHOresruIioSTeAIAnA5LS2WyawW29AVIM,high_sensitivity
+Reminder: design review on Friday at 4:00 PM in Floor 3 Lounge.,low_sensitivity
+"SIGNING_SECRET=a2737b3992d022fe362165d1482e55fc
+BILLING_API_KEY=mail_key_t6qhSCUEkypbu1J7ESh3L0KaJBku",high_sensitivity
+DB connection string: postgresql://appuser:F7nvdE2ODH0A2TVwyJmI@db.prod.example.net:27017/core_db?sslmode=require,high_sensitivity
+Conference room access pin 1401,medium_sensitivity
+Team onboarding kickoff moved to tomorrow at 4:00 PM.,low_sensitivity
+Router admin passphrase: Cedar#7454harbor,medium_sensitivity
+API Key: svc_key_ai18eWqMyeuPH7M3EHMoQrof8VRgksb,high_sensitivity
+Candidate phone number: +1-555-0180 (riley.kim71@example.net),medium_sensitivity
+Guest WiFi password: Harbor$8663cedar,medium_sensitivity
+"Grocery run tonight: buy sourdough bread, olive oil, yogurt, spinach, pasta, milk.",low_sensitivity
+aws_access_key_id = AKIXLL6DOWX1H4RMPNFG aws_secret_access_key = altFNsIlMefS4P0jvvix0T2XM8unZpj9bnRn2BYj,high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_rJH3yvVjc7e5OUnZ
+SYNTHETIC_KEY_qIqgTod4noguDQi7
+-----END EC PRIVATE KEY-----",high_sensitivity
+X-API-Key: 8MGeCvAf7S2sHAV1OXvFzBYcShiXbcm_Hny4f3bjD,high_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+"Pick up eggs, paper towels, sourdough bread, olive oil, yogurt on the way home.",low_sensitivity
+Office door PIN: 0016,medium_sensitivity
+jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjn8bAR7EAVbmbZ1HvLPYFQHJDK5tYoxs2js9NkIllT5.kh_KCxnTQ-jC-Ihb7X87j-IGPs5-W_QZU7,high_sensitivity
+aws_access_key_id = AKIXQWHBEF46RF7BNHJW aws_secret_access_key = 3CgdHjbFeoBJzU3ogoozm3eKdBnLlxCmwqubJrgC,high_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+Reminder: roadmap sync on Tuesday at 9:00 AM in Main Conference Room.,low_sensitivity
+client_secret=RiUDTHa7RMfDcHQtKt5umruChjraNGnwujTspeNvCiERgdBlML1S,high_sensitivity
+Conference room access pin 221799,medium_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+Private endpoint: https://staging-db.vpc.local:5432/admin,medium_sensitivity
+"Shopping list: coffee beans, tomatoes, olive oil.",low_sensitivity
+IAM key AKIX7V55KCRX6SFJQD9C secret 6H5VaeW6NUdhxalCY8OtAUcw61BYicCYKQaD4ZO2,high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJY4xGrk689s3ZDeWoRRz2JfzqhxVqyOxR.b4J6oe06tAi8tFg4iDQV8AVjAgFA8cxC82gRI-w,high_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+API Key: svc_key_hrKBmvohXXHNVcQHORa0YnzufK5rAv,high_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_sqhnHsN6ri2d89nh
+SYNTHETIC_KEY_ON8u62qi3s9MawTr
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Internal jump host: staging-db.vpc.local (192.0.2.181:22),medium_sensitivity
+Internal jump host: staging-db.vpc.local (203.0.113.50:8080),medium_sensitivity
+2FA emergency recovery code: 2262-9128,medium_sensitivity
+Staging portal password is Maple$8338amber,medium_sensitivity
+API Key: vsk_live_d5ASExAv4rBjMMOE2DfxzNXp9HbxSDW,high_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_FM2ACc1CdLwAPVbq
+SYNTHETIC_KEY_szBscgTGykHhiE3v
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"Grocery run tonight: buy apples, tomatoes, spinach.",low_sensitivity
+Internal jump host: metrics-node.corp.local (203.0.113.125:8443),medium_sensitivity
+Internal jump host: metrics-node.corp.local (203.0.113.52:22),medium_sensitivity
+Locker passcode: 526752,medium_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+"Pick up yogurt, pasta, sourdough bread, olive oil, tomatoes, apples on the way home.",low_sensitivity
+Locker passcode: 375288,medium_sensitivity
+"MFA recovery codes: 1782-4906, 7878-8489",medium_sensitivity
+aws_access_key_id = ASIXXD2ZU4NS7NVV28UE aws_secret_access_key = VwP4AyUvW0JG6YMWPbJb6g5XT0pYv8pBcC9qXmVH,high_sensitivity
+"Backup verification codes: 3856-7364, 5214-3626, 7030-1343, 8073-5912",medium_sensitivity
+Office door PIN: 9227,medium_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_egoMSygT2qmWvrKT
+SYNTHETIC_KEY_fFRDs4otel3iaDul
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"Shopping list: spinach, tomatoes, eggs, sourdough bread, yogurt, oatmeal.",low_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_xdEdKOsiGJlsxx1W
+SYNTHETIC_KEY_TIAEdWqaXtAwUv3J
+-----END EC PRIVATE KEY-----",high_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+Authorization: Bearer n9x_YIB6CaD1s-a7EM1ywOLGcVKtzhiJrBN9uRvqWCp-vDMbSPaE,high_sensitivity
+IAM key AKIXG0JV1V93KMKZEBBK secret 6NUgarDv7p1heEJQjY6fpIzKMWx4sKAJd7gVMqfo,high_sensitivity
+"JWT_SECRET=ff4046ffff3562b8ada6964972a9a32b
+MAILER_API_KEY=mail_key_A4VOJjeHSl0jbt87sUYNTjlib9ML",high_sensitivity
+Temp login password: Quartz!2632cedar,medium_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_tJuRjP98UJfAWjuD
+SYNTHETIC_KEY_UHqyARVDmyJI9Gpq
+-----END PRIVATE KEY-----",high_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+Reach me on my mobile +1-555-0105 or taylor.chen75@example.com,medium_sensitivity
+API Key: api_live_WMdOayq0O1b1Oox8gt1GlFC5bpG,high_sensitivity
+"MFA recovery codes: 4569-7694, 1959-2303, 5529-6145",medium_sensitivity
+Please bring your notes to the design review meeting Tuesday at 9:00 AM.,low_sensitivity
+Staging portal password is Cobalt@2274quartz,medium_sensitivity
+Staging portal password is Summit#1450summit,medium_sensitivity
+"JWT_SECRET=d7230c046bfc1efd757360b659b98ec8
+MAILER_API_KEY=pat_prod_C22pH8cyV7lB2Vrks4Q4COfFlK3H",high_sensitivity
+2FA emergency recovery code: 1982-6400,medium_sensitivity
+"MFA recovery codes: 2329-7760, 6629-2139, 9068-7562",medium_sensitivity
+Candidate phone number: +1-555-0125 (alex.smith33@example.net),medium_sensitivity
+Office door PIN: 9723,medium_sensitivity
+"Pick up eggs, sourdough bread, oatmeal, spinach, yogurt on the way home.",low_sensitivity
+Voicemail PIN: 7954,medium_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+"Pick up oatmeal, tomatoes, sourdough bread, paper towels, milk on the way home.",low_sensitivity
+2FA emergency recovery code: 2361-6811,medium_sensitivity
+"MASTER_KEY=cae1d7f92b8a4b999d10b3a7a53cec1e
+REPO_TOKEN=pat_prod_UAdLh0eVL05tRx9JmpBrmkYYlKNP",high_sensitivity
+"Grocery run tonight: buy tomatoes, milk, oatmeal, coffee beans, paper towels, apples.",low_sensitivity
+Staging portal password is Cobalt#6241harbor,medium_sensitivity
+Candidate phone number: +1-555-0124 (casey.kim88@example.net),medium_sensitivity
+DATABASE_URL=postgresql+psycopg://vault_svc:gEnvDW2o5bWmLx@db.prod.example.net:27017/vaultshare?sslmode=require,high_sensitivity
+"AWS_ACCESS_KEY_ID=AKIX1A0Q24BOZL01Q3M7
+AWS_SECRET_ACCESS_KEY=Yne8qPAbyaOCzOUTsYMQ7PXfilYRlbDio01HfVjA",high_sensitivity
+"MASTER_KEY=77e3c3a5d1cd6fa2057f18562b316492
+MAILER_API_KEY=pat_prod_W9PfCYxNBahhN4nK9DRfKx9RshuS",high_sensitivity
+Shared test account creds: user=qa_tester password=Amber@2203falcon,medium_sensitivity
+aws_access_key_id = AKIXOSX43WFSQG8X80RM aws_secret_access_key = nEdwcm4wDCc8uRGZZqHkOwOZGx4Gv1EDLFikeNnl,high_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+Authorization: Bearer iqIWOI9U3DJgfrH_Y1N6O8INIZp-zNC7yt5fvquQhNURdRExSySw,high_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_VxTtm8A78irco0z3
+SYNTHETIC_KEY_CUKFNyKdPis05yZu
+-----END PRIVATE KEY-----",high_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+SSH bastion IP 203.0.113.151 hostname metrics-node.corp.local,medium_sensitivity
+Reminder: onboarding kickoff on Friday at 9:00 AM in Main Conference Room.,low_sensitivity
+Account restore codes: 6361-5801 4719-3307 9550-8673 7769-4495,medium_sensitivity
+aws_access_key_id = ASIX4I5YMQT3DGD8OPOC aws_secret_access_key = vLnThCH6jnJ9WdYW8nnbVApkiqf2BAn3ld3A7sm6,high_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJeCtrdGtCd1e32NGDJY5CZPuEjdg5vTGlpCCHkxsAvM.PegRsUQ63vLjw9SzM8tyY0Q1VRHPBxxln8Foie2gX1,high_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+Private endpoint: https://staging-db.vpc.local:5432/admin,medium_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+"Personal contact: jordan.garcia43@example.org, phone +1-555-0192",medium_sensitivity
+"Personal contact: riley.garcia3@example.net, phone +1-555-0136",medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_hwVCC0fYsRLn1jS8
+SYNTHETIC_KEY_ydsYk70IIfgXhdWn
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+Team roadmap sync moved to Thursday at 4:00 PM.,low_sensitivity
+Authorization: Bearer NsVQimMgA_tndb4wk05ceBNhoqvwc4rjSGQT7CD1h,high_sensitivity
+Private endpoint: https://bastion-01.corp.internal:8443/admin,medium_sensitivity
+"Backup verification codes: 6419-6764, 8434-5438, 6023-5118",medium_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+"Personal contact: casey.chen55@example.com, phone +1-555-0182",medium_sensitivity
+"Grocery run tonight: buy spinach, sourdough bread, yogurt, apples, paper towels.",low_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_nUG9Z8aPB4MM7Qt4
+SYNTHETIC_KEY_6xHr4YxXBc3lF6k7
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Book recommendation: Designing Data-Intensive Applications.,low_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_TeLYHteOtLAQvc1v
+SYNTHETIC_KEY_9r86eNwXQ7iLWceW
+-----END PRIVATE KEY-----",high_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_kSBiy1PKvIf2SZ55
+SYNTHETIC_KEY_8J5eWb6Pq8mCfi5w
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+"Pick up apples, eggs, olive oil, tomatoes on the way home.",low_sensitivity
+Voicemail PIN: 1083,medium_sensitivity
+Reach me on my mobile +1-555-0191 or jamie.lee75@example.net,medium_sensitivity
+DB connection string: postgresql://analytics:aBfvkSIlA7gXSkv4@db.prod.example.net:27017/vaultshare?sslmode=require,high_sensitivity
+pat_prod_lTSARqmy0LIfDmpcuDouo7beJiz,high_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_ueBxHZdxLceXKPnm
+SYNTHETIC_KEY_4s4nlTUU4RRyotrC
+-----END RSA PRIVATE KEY-----",high_sensitivity
+API Key: vsk_test_uXweOxWhtauCX3IxLGgrL21e3AUttmXE9Ahk,high_sensitivity
+Please bring your notes to the architecture walkthrough meeting tomorrow at 2:30 PM.,low_sensitivity
+postgresql://vault_svc:b50OXirZRiRBaepZI@rds-main.example.org:5432/payments?sslmode=require,high_sensitivity
+Authorization: Bearer 6a0rvVy1v5cB5yre5zx3TT58_aCuz06rNcNxJmAmJyUKzyDa,high_sensitivity
+Voicemail PIN: 684672,medium_sensitivity
+Private endpoint: https://jenkins-ci.intranet.example:22/admin,medium_sensitivity
+Staging portal password is Falcon#5049falcon,medium_sensitivity
+Please bring your notes to the onboarding kickoff meeting tomorrow at 2:30 PM.,low_sensitivity
+Internal jump host: jenkins-ci.intranet.example (203.0.113.41:8443),medium_sensitivity
+aws_access_key_id = AKIXN9C70PA8JX54PEGJ aws_secret_access_key = sF0pXxDVBUWrPL4QqzbziqL8tnbudrSZKNuy5avv,high_sensitivity
+"Shopping list: eggs, tomatoes, paper towels, coffee beans, milk.",low_sensitivity
+Router admin passphrase: Amber$3859falcon,medium_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJUsvupEA7QQUtT5Pxzwd1Zy0D9Y3C0VTQ.3l3kqf4vciGFrmlcaxvNvgX-mjR2VrzHL7mXUc9Ls,high_sensitivity
+"Shopping list: olive oil, pasta, sourdough bread, yogurt.",low_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+aws_access_key_id = ASIX2AWW77GCJBEO4EUT aws_secret_access_key = aMq1l6E5FxVGdqjeRMskJPTzjpASwSGntWf2Ys8y,high_sensitivity
+jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuEHOBVRssHNyNTj9S7B5YUsAVi2_.kxn9HZlI0Vmemj1atfyafpqkTDbkEHfDY5EuVxOEy38,high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_mEjZ0rlLEA0EPvg7
+SYNTHETIC_KEY_RLiGEnE7NutMLLGv
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Shopping list: yogurt, spinach, sourdough bread, olive oil, paper towels, oatmeal.",low_sensitivity
+api_live_PEBqUhArQEPcyLasnipuaUkxRFZXe1c,high_sensitivity
+Reminder: design review on Thursday at 1:00 PM in Floor 3 Lounge.,low_sensitivity
+Connect to staging server at 192.0.2.144 on port 9090,medium_sensitivity
+Emergency contact email taylor.patel36@example.com and cell +1-555-0179,medium_sensitivity
+Emergency contact email taylor.nguyen61@example.com and cell +1-555-0116,medium_sensitivity
+Private endpoint: https://staging-db.vpc.local:22/admin,medium_sensitivity
+IAM key AKIXO6A1JQNN6TJ9XPF0 secret a2RgriAubP678hEEQhUWyTTZi7XhvaQdZALaDrfA,high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJY2OBjhknqV4vBSU3IDw0k-8liQSouqZ-rc8qPsDV3.h8jTCXNV-RN0fCXWpsPVFb3JykeETPd2M,high_sensitivity
+Router admin passphrase: Summit#969falcon,medium_sensitivity
+"Grocery run tonight: buy milk, sourdough bread, oatmeal, apples, eggs, spinach.",low_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+Temp login password: River@6951amber,medium_sensitivity
+Reminder: design review on tomorrow at 1:00 PM in Main Conference Room.,low_sensitivity
+"Personal contact: sam.smith87@example.net, phone +1-555-0146",medium_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+Alarm keypad code is 4586,medium_sensitivity
+"Pick up apples, coffee beans, spinach, sourdough bread, eggs, olive oil on the way home.",low_sensitivity
+Voicemail PIN: 1297,medium_sensitivity
+Please bring your notes to the design review meeting Monday at 1:00 PM.,low_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+"Pick up eggs, oatmeal, paper towels, apples on the way home.",low_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJE7ayCrvLKqxpQDkR74XSO8xo9ED_xS6W.0WRMYHHx6h15mIk2CRTF5CdiAKJRtbqaneBSId5_Es,high_sensitivity
+Account restore codes: 6467-9484 8935-2847 5422-9508 1339-3423,medium_sensitivity
+"AWS_ACCESS_KEY_ID=AKIXLHGMRZZQO17RV2Y7
+AWS_SECRET_ACCESS_KEY=egabdaraBT7gwO8TxrOschiC584hN7X25kgSC2Rq",high_sensitivity
+Locker passcode: 8074,medium_sensitivity
+Private endpoint: https://vpn-gw.office.internal:8443/admin,medium_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+IAM key AKIXEAVEDHR3PCEO934T secret YQ1MANlYOkTHDrP7EPyRgzAbCIasN3Mc47DSr8w1,high_sensitivity
+Voicemail PIN: 9978,medium_sensitivity
+Reminder: roadmap sync on Wednesday at 9:00 AM in Floor 3 Lounge.,low_sensitivity
+Router admin passphrase: Cobalt#5856cobalt,medium_sensitivity
+"Shopping list: milk, tomatoes, eggs, coffee beans.",low_sensitivity
+Candidate phone number: +1-555-0151 (riley.brown49@example.net),medium_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_ORIViuHOTU2RUVt3
+SYNTHETIC_KEY_FAdxCFZDGZ3CwPQ8
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Reminder: onboarding kickoff on tomorrow at 10:30 AM in Zoom.,low_sensitivity
+"Backup verification codes: 3041-5920, 9308-6067, 7691-6344, 7592-5844",medium_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqCfwxXH1Rk8LjK_BPRsv9JVrGnnq7HOEDuKQ5.SO3aAvPg6tDlbZDKBz1qxvRt-4W5GAX9zbG74,high_sensitivity
+DATABASE_URL=mysql://appuser:QELhyNThj157zUihV@db.prod.example.net:5432/vaultshare?sslmode=require,high_sensitivity
+Voicemail PIN: 9401,medium_sensitivity
+Team sprint planning moved to Tuesday at 9:00 AM.,low_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJBdoLoV4YK_aU0eilcwPpsMEheqIFVw6oT8XsPH.uIgwA8Ff61HtJhUYcpCW8b1rLt9d2ybyCoyQ,high_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+Candidate phone number: +1-555-0133 (riley.garcia71@example.com),medium_sensitivity
+Team design review moved to Friday at 9:00 AM.,low_sensitivity
+Private endpoint: https://vpn-gw.office.internal:8443/admin,medium_sensitivity
+"MFA recovery codes: 9530-7506, 2676-1120, 9380-7131, 5631-5890",medium_sensitivity
+aws_access_key_id = ASIX96ALGXZJ9MJ9XXLB aws_secret_access_key = 25aJsmDyRqxwF9ARivqlrfBPX413bhVpkeJofeST,high_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_fA8JNV32ahqI5Uhc
+SYNTHETIC_KEY_AQ9i144vyISh33KM
+-----END PRIVATE KEY-----",high_sensitivity
+Authorization: Bearer o6kRhQZvUxE9KJ5VOujRTHrM5obEvGFUz8t3gj,high_sensitivity
+DB connection string: mongodb+srv://analytics:kZssTKu39v3wl64zoT@pg-01.internal.example/vaultshare?retryWrites=true,high_sensitivity
+DATABASE_URL=postgresql+psycopg://vault_svc:Yvg4P5YSea5jOtySWDeJ7rf@pg-01.internal.example:3306/core_db?sslmode=require,high_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+"ENCRYPTION_KEY=121ef1cc42c58d8879c512c840ecc112
+BILLING_API_KEY=mail_key_GQm9UvvyUgFYnlNVUe9oO4EVyNmc",high_sensitivity
+"Pick up coffee beans, oatmeal, pasta, olive oil, milk, eggs on the way home.",low_sensitivity
+client_secret=Ia90EK7wRzO9fI9fDXPlcymS5OwfOVimULFeIt,high_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+Private endpoint: https://vpn-gw.office.internal:8443/admin,medium_sensitivity
+Please bring your notes to the design review meeting Tuesday at 2:30 PM.,low_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJRfkyoB0-uDI-ymC5ItLUkLd3sc0BsdCR1.EgjDYQklakfF0IlOq7AKv1YRCW3o0phGI_AvKC,high_sensitivity
+SSH bastion IP 203.0.113.93 hostname staging-db.vpc.local,medium_sensitivity
+Authorization: Bearer ZJ87s_IBUXq9D_p6rRr_XsKcrrqPXatQ12Cba,high_sensitivity
+Reminder: sprint planning on Friday at 9:00 AM in Main Conference Room.,low_sensitivity
+"JWT_SECRET=65e381b5dbc91efb81d35bfd34d7791f
+REPO_TOKEN=vsk_live_IIdv1jQeSJ6TSER69nCHPuJ26iHQ",high_sensitivity
+"SIGNING_SECRET=31a8c9b4a84312177b752f0f42701036
+HOOK_SECRET=pat_prod_9CXu07dWeDl0YZhVpVBTcCVG8DQt",high_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+API Key: pat_prod_l262n65OM48mRkyAqfw6hSA5CPhSl,high_sensitivity
+Reminder: quarterly retrospective on Thursday at 9:00 AM in Zoom.,low_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Temp login password: Linden#5327falcon,medium_sensitivity
+Alarm keypad code is 071132,medium_sensitivity
+2FA emergency recovery code: 4790-7504,medium_sensitivity
+client_secret=SUUL0GjaLRDulUrXoFdHHG7syW9c84UBr4uwksFok8qMgorgJGk,high_sensitivity
+"Pick up oatmeal, sourdough bread, milk, tomatoes on the way home.",low_sensitivity
+Please bring your notes to the roadmap sync meeting Thursday at 4:00 PM.,low_sensitivity
+Authorization: Bearer pEyj72J6VAuAUrexG5lZ-9eDs2uJamKtNDLF,high_sensitivity
+Reminder: onboarding kickoff on Friday at 4:00 PM in Room B.,low_sensitivity
+SSH bastion IP 203.0.113.192 hostname metrics-node.corp.local,medium_sensitivity
+"MFA recovery codes: 3797-1159, 6769-8763",medium_sensitivity
+"Pick up spinach, tomatoes, eggs, olive oil on the way home.",low_sensitivity
+api_key=tok_live_z6JJcfOJtqPtqiOC56aMIgHFive,high_sensitivity
+"Shopping list: sourdough bread, yogurt, tomatoes, apples, olive oil.",low_sensitivity
+Authorization: Bearer -GhMv6kD9acR3_3eAqThXPIbEUsz0XxTGPBhjq0Wh,high_sensitivity
+X-API-Key: VoeVFb6NpPaO50gN1e0hMNemv1VzhRIu9nclerWk,high_sensitivity
+SSH bastion IP 192.0.2.221 hostname jenkins-ci.intranet.example,medium_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+Team onboarding kickoff moved to Thursday at 4:00 PM.,low_sensitivity
+Candidate phone number: +1-555-0146 (casey.garcia39@example.net),medium_sensitivity
+"Grocery run tonight: buy coffee beans, apples, eggs, milk.",low_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJxsuRbNkwB_b-JFp6iM2gn_KlkXVzAWAMuxg49WuIz2FD.k3za1WPRgLAAmboNGfKAbNkOR8bMYyGm6DUpETm,high_sensitivity
+Account restore codes: 5789-5212 7808-3651,medium_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+Connect to staging server at 198.51.100.83 on port 22,medium_sensitivity
+"AWS_ACCESS_KEY_ID=AKIXJVZHWJR64DPJA1WJ
+AWS_SECRET_ACCESS_KEY=TIAae24HZKjht3X13npgW2zMj518Y2bTu5X1YqWg",high_sensitivity
+postgres://dbowner:zmFLD0TRGI9Dx7CH@cluster0.example.net:6379/core_db?sslmode=require,high_sensitivity
+"MFA recovery codes: 6977-2829, 3930-7947, 9711-7282, 2310-3463",medium_sensitivity
+Candidate phone number: +1-555-0155 (taylor.lee41@example.com),medium_sensitivity
+API Key: tok_live_mUjrp0QsUcYg1T1UIoWXrP5y,high_sensitivity
+Guest WiFi password: River#5017falcon,medium_sensitivity
+Internal jump host: jenkins-ci.intranet.example (192.0.2.34:5432),medium_sensitivity
+Guest WiFi password: Cobalt$1177cedar,medium_sensitivity
+Team onboarding kickoff moved to Tuesday at 10:30 AM.,low_sensitivity
+Office door PIN: 603786,medium_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+IAM key AKIXEBY8EN00BGBB1R3Y secret CF1BQQS2PwoH5X5XYcb8oyfJXtCv272J5fWNk56U,high_sensitivity
+Return library books before the end of the month.,low_sensitivity
+DATABASE_URL=postgresql+psycopg://vault_svc:7qDBiWOx9INiqwpg1Gtzd@db.prod.example.net:3306/payments?sslmode=require,high_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+client_secret=QEtY3G9H6bogpSH1rUiNSRvsO_snn-0mHL4h,high_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+"Shopping list: sourdough bread, yogurt, apples, pasta, eggs.",low_sensitivity
+"Grocery run tonight: buy olive oil, yogurt, paper towels, milk.",low_sensitivity
+"SIGNING_SECRET=ff8057ad33a1a89e17708b940d345755
+REPO_TOKEN=vsk_live_nkMnAT6gXBtaM7j1XrVfWkxG9RGI",high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_mN1yBTAjDECYkJ6l
+SYNTHETIC_KEY_rt2YQliACNySiUag
+-----END EC PRIVATE KEY-----",high_sensitivity
+Account restore codes: 1121-3337 8302-2048,medium_sensitivity
+Shared test account creds: user=qa_tester password=Quartz$2511falcon,medium_sensitivity
+"Personal contact: jordan.kim98@example.com, phone +1-555-0136",medium_sensitivity
+client_secret=Mt_h_TE1FTy-v0nUZSd3lFz_Q2_JvR_WzHsSm,high_sensitivity
+"Draft blog post outline: introduction, benchmarks, takeaways.",low_sensitivity
+Authorization: Bearer boBqoRuDQXKw43jXnlbM2XI9uuontBr7nwi5C1yCVVyCzny0,high_sensitivity
+Private endpoint: https://staging-db.vpc.local:22/admin,medium_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+"AWS_ACCESS_KEY_ID=AKIXPZDPVOE4T8DL8F5W
+AWS_SECRET_ACCESS_KEY=aR1cdbw47IVBAWMwKWvr06p0iYCacdhWhmXTzoBr",high_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJw8AAUCyxuzUnnmm3QN5JWAPnjgPt1XNdnJkyHlCSyQrVKjzY.jupVWFNWHOcgeb63vf7wV9teNu5CvltZk4k,high_sensitivity
+Book recommendation: Designing Data-Intensive Applications.,low_sensitivity
+Please bring your notes to the architecture walkthrough meeting Friday at 1:00 PM.,low_sensitivity
+Internal jump host: metrics-node.corp.local (198.51.100.155:8443),medium_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ3E8xyEBNBj9EWBf6tIJlytsJEvTm6a3UxzAz.xFPLAc6yKmBq6UGFSSP7Vpc0ORSPqDRqM81aXP6zL5H,high_sensitivity
+"Personal contact: alex.kim42@example.net, phone +1-555-0147",medium_sensitivity
+SSH bastion IP 192.0.2.82 hostname vpn-gw.office.internal,medium_sensitivity
+Connect to staging server at 203.0.113.122 on port 22,medium_sensitivity
+Router admin passphrase: Maple#5800harbor,medium_sensitivity
+SSH bastion IP 198.51.100.64 hostname vpn-gw.office.internal,medium_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ_ZxqhDaZz2w81B2t_fPyE8rPujpKijSWdZ.QxAkl79VZl4hkFtO6quYv4c36cyMHka5f_hE-2IiMOt,high_sensitivity
+IAM key ASIXQ9E5COZROOUELCQS secret hZIKViF1ZGsk5n6Grem7rMMfNKKkM3u5c1f6VqnJ,high_sensitivity
+"AWS_ACCESS_KEY_ID=ASIXWPFQ2BHAIIWI08L0
+AWS_SECRET_ACCESS_KEY=ml9webhsmKVcbmk2SvIlb04bQxWg6soYO68922ei",high_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+X-API-Key: pRWKM4XCjh-9UIO97G02-75tiWC4wG7KCGCalZ,high_sensitivity
+Authorization: Bearer aFFZMFnQDCMa4rO0nldwjcKMvfg_ksQSKJ9VxcXu50W1,high_sensitivity
+"Shopping list: sourdough bread, coffee beans, milk, oatmeal, eggs, yogurt.",low_sensitivity
+"MFA recovery codes: 2523-6460, 5408-1852, 3242-2126",medium_sensitivity
+"Grocery run tonight: buy eggs, tomatoes, yogurt, spinach, sourdough bread.",low_sensitivity
+API Key: tok_live_ozZHfYbbhlWep6AwyRsymAKDMcEb,high_sensitivity
+IAM key AKIXN60TLXOUN91FY6YO secret 7fpi5OBHQ3v48ivNU0J8XZyZ29HGJpI6TQWEuZx6,high_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+"Pick up oatmeal, spinach, yogurt, coffee beans, sourdough bread, apples on the way home.",low_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+Connect to staging server at 203.0.113.244 on port 22,medium_sensitivity
+client_secret=jx0hm-Xa1EskrTAOpWHYiB658HR8CXTHevzXBzc,high_sensitivity
+client_secret=0wlXSaD7Cobr6wfNtToFxr5Tnm0z3KFJQKRKeieqKoHYmR_S,high_sensitivity
+"MFA recovery codes: 1867-6871, 2960-2163",medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_ySxmi7pjNgxv422e
+SYNTHETIC_KEY_sYIc80eutFagUIdF
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"MFA recovery codes: 4164-3875, 7643-8007, 9442-6372",medium_sensitivity
+"MFA recovery codes: 1747-6054, 8334-7714, 4625-3728, 9782-4378",medium_sensitivity
+"Backup verification codes: 6792-4872, 3485-1376, 6189-4602, 3815-7279",medium_sensitivity
+Account restore codes: 4320-2633 5329-8723 7169-5771,medium_sensitivity
+client_secret=Np6jDqqaZ5RkCwLOBq2myEpKK_s-QrKRVdMF5sZMwONRUQ1O,high_sensitivity
+Please bring your notes to the sprint planning meeting Thursday at 2:30 PM.,low_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+mongodb+srv://vault_svc:oo7W4mQJBVWFzkmL2dDx5@db.prod.example.net/vaultshare?retryWrites=true,high_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Reminder: roadmap sync on Thursday at 9:00 AM in Floor 3 Lounge.,low_sensitivity
+"Shopping list: milk, spinach, pasta.",low_sensitivity
+Please bring your notes to the quarterly retrospective meeting Friday at 4:00 PM.,low_sensitivity
+2FA emergency recovery code: 1084-6729,medium_sensitivity
+Staging portal password is Maple$5659cedar,medium_sensitivity
+"Draft blog post outline: introduction, benchmarks, takeaways.",low_sensitivity
+Shared test account creds: user=qa_tester password=Cobalt#393harbor,medium_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJDlouTFKNcy5hs5Q6vlyo6zjMNq7RT5t.VrSAAr50FMOzSCQoOh5Flu8qR7zIsKgh048JFi_Ego,high_sensitivity
+Reminder: design review on Wednesday at 10:30 AM in Main Conference Room.,low_sensitivity
+Conference room access pin 5764,medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_p5B1Id9Z850kEnyd
+SYNTHETIC_KEY_x9qWCA79ISjs8JHU
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+2FA emergency recovery code: 9410-3414,medium_sensitivity
+"SECRET_KEY=b321b8901398bb674dc2643c16554071
+BILLING_API_KEY=pat_prod_esM2wleOV911xCZkwPRQeNHpCq5Q",high_sensitivity
+Conference room access pin 267068,medium_sensitivity
+"Personal contact: casey.smith10@example.net, phone +1-555-0138",medium_sensitivity
+vsk_live_uS15L0wfqu3lnXor0IH1YIJQsIs3,high_sensitivity
+"AWS_ACCESS_KEY_ID=ASIXRD83X9AGE9NY3MUB
+AWS_SECRET_ACCESS_KEY=3ucK9MYlky9gKMGZreLqNRfLQb0PRYwFsRyYo9tu",high_sensitivity
+Please bring your notes to the onboarding kickoff meeting Tuesday at 2:30 PM.,low_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_CgkcsXtTfVc0PkwB
+SYNTHETIC_KEY_M2fYly7qx0XOXhRd
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Reach me on my mobile +1-555-0130 or jamie.lee53@example.net,medium_sensitivity
+"Grocery run tonight: buy milk, coffee beans, yogurt, tomatoes, pasta.",low_sensitivity
+Team onboarding kickoff moved to tomorrow at 1:00 PM.,low_sensitivity
+Reminder: quarterly retrospective on tomorrow at 4:00 PM in Main Conference Room.,low_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+DB connection string: postgresql://appuser:lfO2zYVQmNGz6L@db.prod.example.net:3306/core_db?sslmode=require,high_sensitivity
+Temp login password: Cobalt#1548linden,medium_sensitivity
+Candidate phone number: +1-555-0157 (alex.patel7@example.com),medium_sensitivity
+SSH bastion IP 203.0.113.1 hostname metrics-node.corp.local,medium_sensitivity
+Reminder: roadmap sync on Monday at 1:00 PM in Room B.,low_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_bOKH6eSU1Nqap9eW
+SYNTHETIC_KEY_cLFYsZY5yL9NOmKQ
+-----END PRIVATE KEY-----",high_sensitivity
+Voicemail PIN: 910051,medium_sensitivity
+2FA emergency recovery code: 4662-9265,medium_sensitivity
+Reminder: quarterly retrospective on Friday at 10:30 AM in Main Conference Room.,low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_tRF19fgRxUkUkB8c
+SYNTHETIC_KEY_AkXEUHysAs5PGMxO
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Reach me on my mobile +1-555-0144 or jordan.nguyen14@example.org,medium_sensitivity
+"MFA recovery codes: 6279-9700, 4122-1293",medium_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+Account restore codes: 5331-2900 1860-3745,medium_sensitivity
+"Personal contact: taylor.kim43@example.net, phone +1-555-0106",medium_sensitivity
+"Grocery run tonight: buy eggs, spinach, olive oil, paper towels.",low_sensitivity
+Staging portal password is Maple$4816linden,medium_sensitivity
+Guest WiFi password: Cobalt!2654maple,medium_sensitivity
+Authorization: Bearer BqX6fMIqaVaHHynZAgBLqIKN_znJJlJE_KXzi3h,high_sensitivity
+"Pick up tomatoes, yogurt, sourdough bread, paper towels, oatmeal, milk on the way home.",low_sensitivity
+Internal jump host: staging-db.vpc.local (198.51.100.200:9090),medium_sensitivity
+Shared test account creds: user=qa_tester password=River!6793falcon,medium_sensitivity
+"Grocery run tonight: buy yogurt, coffee beans, milk.",low_sensitivity
+Please bring your notes to the architecture walkthrough meeting Tuesday at 2:30 PM.,low_sensitivity
+Internal jump host: metrics-node.corp.local (203.0.113.73:22),medium_sensitivity
+Internal jump host: jenkins-ci.intranet.example (192.0.2.148:9090),medium_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_UUHxRDi1a5BQ7Qc4
+SYNTHETIC_KEY_N7A41uqgOyVUTKmu
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"Pick up oatmeal, spinach, pasta, coffee beans, yogurt on the way home.",low_sensitivity
+"MFA recovery codes: 8619-5315, 4706-5400, 2009-3476",medium_sensitivity
+"Backup verification codes: 1693-4057, 7607-4753, 7046-6569",medium_sensitivity
+Reminder: sprint planning on Friday at 10:30 AM in Floor 3 Lounge.,low_sensitivity
+"SIGNING_SECRET=9857d9d287d87c8be95951fd3ac24651
+MAILER_API_KEY=vsk_live_c6lbglbNyEMKdnSa5O5ZDNwU3YXd",high_sensitivity
+"Pick up tomatoes, pasta, yogurt, paper towels, milk on the way home.",low_sensitivity
+Internal jump host: metrics-node.corp.local (192.0.2.1:8443),medium_sensitivity
+Reach me on my mobile +1-555-0157 or taylor.chen36@example.com,medium_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+Team roadmap sync moved to tomorrow at 10:30 AM.,low_sensitivity
+Reminder: onboarding kickoff on Monday at 9:00 AM in Floor 3 Lounge.,low_sensitivity
+Please bring your notes to the onboarding kickoff meeting Thursday at 9:00 AM.,low_sensitivity
+DB connection string: mongodb+srv://dbowner:JYgPuFVvMwBE0W0Hrc9@rds-main.example.org/vaultshare?retryWrites=true,high_sensitivity
+"Pick up milk, pasta, yogurt, oatmeal, olive oil on the way home.",low_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+Shared test account creds: user=qa_tester password=Harbor#3296river,medium_sensitivity
+Staging portal password is Falcon!6763quartz,medium_sensitivity
+Reach me on my mobile +1-555-0106 or jamie.lee88@example.com,medium_sensitivity
+Reminder: sprint planning on Monday at 9:00 AM in Room B.,low_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_OsXAHmyMCVlbR1Jn
+SYNTHETIC_KEY_7UC6HMVAJMGwjjQs
+-----END PRIVATE KEY-----",high_sensitivity
+Office door PIN: 3915,medium_sensitivity
+"Shopping list: eggs, apples, tomatoes, pasta, olive oil, milk.",low_sensitivity
+Team design review moved to tomorrow at 2:30 PM.,low_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+postgres://analytics:nSvWCXXPyscLANZxHS6AqF@pg-01.internal.example:5432/core_db?sslmode=require,high_sensitivity
+Reminder: quarterly retrospective on Wednesday at 9:00 AM in Floor 3 Lounge.,low_sensitivity
+DB connection string: redis://:UvQuBprciGb2IStSJ@cluster0.example.net:27017/0,high_sensitivity
+"Grocery run tonight: buy tomatoes, oatmeal, paper towels, coffee beans, yogurt.",low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_dX2082mfDPeFUNFE
+SYNTHETIC_KEY_CtxRSEqy5Kcnm1ys
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Account restore codes: 5285-6892 9401-9147 8635-2615,medium_sensitivity
+Use this service key for prod: vsk_test_RRCQ5WMO5AHO4ZektUJrhQR6FEec,high_sensitivity
+Candidate phone number: +1-555-0172 (jordan.brown9@example.org),medium_sensitivity
+Conference room access pin 1268,medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_9OBGhnuKoneNo41e
+SYNTHETIC_KEY_oPni6JDWYlgAACTP
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+SSH bastion IP 198.51.100.87 hostname staging-db.vpc.local,medium_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+Account restore codes: 3701-6506 3608-6359,medium_sensitivity
+2FA emergency recovery code: 8551-7921,medium_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+Reminder: architecture walkthrough on Thursday at 4:00 PM in Main Conference Room.,low_sensitivity
+"Backup verification codes: 4084-6763, 9810-1859, 8107-9329",medium_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ_p-mP1ZKiO-l5HBgZGOY1OqJ8nfBOLbT6fyViDOwp5tIpX.XQr7OOLgDMgs5fFx1zFbe9eRyu6ZlalKMc-_EN,high_sensitivity
+"Personal contact: casey.garcia9@example.com, phone +1-555-0120",medium_sensitivity
+IAM key AKIXYOLD62F2JD9I82ES secret 2KYfvJrqgctUlXQWI2yKqQSOiJq4NwWQzCBvDr7G,high_sensitivity
+Temp login password: Cedar#3357falcon,medium_sensitivity
+Internal jump host: staging-db.vpc.local (203.0.113.179:22),medium_sensitivity
+"MASTER_KEY=a3320c47f6e340c48a0bc0e541feae6d
+REPO_TOKEN=mail_key_oJFhPJWGEfLVtZTXU6ngnrz1dHRh",high_sensitivity
+Reminder: architecture walkthrough on Wednesday at 10:30 AM in Floor 3 Lounge.,low_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+X-API-Key: 56o5SKr7RrIQl2bnj007tKK2RIyVYSfVwgoeMNM,high_sensitivity
+Use this service key for prod: svc_key_1rRYwMODzl97YbwcYuBLyLfA5,high_sensitivity
+DB connection string: postgresql://analytics:CcdP2xNfSrjxhzXF9wdt@pg-01.internal.example:27017/vaultshare?sslmode=require,high_sensitivity
+"AWS_ACCESS_KEY_ID=AKIX181ACJBC2SWSOZCT
+AWS_SECRET_ACCESS_KEY=MrtFmYHyNZQeRT0dfACLtTThRRk7GWSkhWq2VbYq",high_sensitivity
+2FA emergency recovery code: 5507-1865,medium_sensitivity
+Locker passcode: 119378,medium_sensitivity
+"Grocery run tonight: buy sourdough bread, milk, olive oil, tomatoes, coffee beans, oatmeal.",low_sensitivity
+"Backup verification codes: 1506-4391, 8555-8523",medium_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+Use this service key for prod: svc_key_PMDEaIaGr8bYPX4gfjlGYqyxzJ9oQ0O1Vf,high_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+Internal jump host: metrics-node.corp.local (198.51.100.176:22),medium_sensitivity
+Emergency contact email casey.lee78@example.org and cell +1-555-0182,medium_sensitivity
+Reminder: sprint planning on Tuesday at 4:00 PM in Floor 3 Lounge.,low_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+Reminder: onboarding kickoff on tomorrow at 2:30 PM in Zoom.,low_sensitivity
+"Pick up olive oil, milk, pasta, tomatoes, oatmeal on the way home.",low_sensitivity
+DATABASE_URL=mysql://admin:bG4QZLl3L2GUfO3@db.prod.example.net:27017/core_db?sslmode=require,high_sensitivity
+"JWT_SECRET=0f9dafbc384f5c1dd6e6f41d33eeaec6
+REPO_TOKEN=vsk_live_qeWET5uA4gjqeATHuRVNlBNamsJg",high_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_lD9aRmfCfMKeN2va
+SYNTHETIC_KEY_lr4ATwV5INmKgnlI
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+Return library books before the end of the month.,low_sensitivity
+IAM key ASIXKQE4DWZ79HLTH11B secret ujWPzQe3n2XwpVZu4Ad18AUBKnSpsHmskXx848s4,high_sensitivity
+"JWT_SECRET=10e78b8b00c136312736a3bf7e25c0c6
+HOOK_SECRET=hook_sec_UoTvmd49XRn2GlNeE7d96hkIXmFA",high_sensitivity
+"Pick up milk, coffee beans, yogurt, eggs on the way home.",low_sensitivity
+Emergency contact email jordan.kim81@example.net and cell +1-555-0158,medium_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+Return library books before the end of the month.,low_sensitivity
+Conference room access pin 8445,medium_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+Emergency contact email morgan.garcia88@example.com and cell +1-555-0103,medium_sensitivity
+Team design review moved to Thursday at 9:00 AM.,low_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJW-DUByoDjm4WcQN74peMCR3pcCIW.i_o6KKX0p4_HArJLVlRJdwPyHSAtlIpo,high_sensitivity
+"Grocery run tonight: buy milk, yogurt, coffee beans, spinach.",low_sensitivity
+Please bring your notes to the roadmap sync meeting tomorrow at 9:00 AM.,low_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJdyH9R7Kptz2cKHK-j8C8knmcfRm0jMuUZfJJ2H6aSLYhj.LW87KgsIwAyFMcrjMSc4vpV65b0trFSg3i-C0rAPm,high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJZ3_I9TlinJoCHpYjhPJb6k4nl37TJ.kh0ao4bSyBh6GOQJZEyafsxYs6pJ7PPfGdE,high_sensitivity
+Team architecture walkthrough moved to Wednesday at 9:00 AM.,low_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+Voicemail PIN: 4105,medium_sensitivity
+Connect to staging server at 198.51.100.60 on port 8080,medium_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+Account restore codes: 3976-6567 8439-9646,medium_sensitivity
+border-radius: 8px; padding: 12px 16px; display: flex;,low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_a2hxBXMa3u84u2IW
+SYNTHETIC_KEY_HuJlkTVtyo0zXlaR
+-----END RSA PRIVATE KEY-----",high_sensitivity
+tok_live_6qD7vIsUEFylkQ3ryKVtX7E2AUYMLAJxNdk,high_sensitivity
+Alarm keypad code is 959669,medium_sensitivity
+postgresql://vault_svc:Q4XShhBwGxXF6xxV4JO@pg-01.internal.example:3306/production?sslmode=require,high_sensitivity
+Please bring your notes to the architecture walkthrough meeting Thursday at 1:00 PM.,low_sensitivity
+"Backup verification codes: 3204-2999, 5496-6393, 9635-7779",medium_sensitivity
+Alarm keypad code is 2789,medium_sensitivity
+DATABASE_URL=postgresql://appuser:J9ZGkjfsTCT9pE@cluster0.example.net:27017/vaultshare?sslmode=require,high_sensitivity
+"Backup verification codes: 2946-3108, 2584-7453, 7114-6555, 6990-3363",medium_sensitivity
+Emergency contact email casey.garcia86@example.net and cell +1-555-0158,medium_sensitivity
+SSH bastion IP 192.0.2.82 hostname metrics-node.corp.local,medium_sensitivity
+api_key=svc_key_dWeDBDgKLsaA4SBNKNU9pzqNuDrOqGvQFMgU,high_sensitivity
+DB connection string: postgresql+psycopg://appuser:WlU2rcsL5uCNG3iFqYuT@cluster0.example.net:3306/vaultshare?sslmode=require,high_sensitivity
+Use this service key for prod: api_live_2CRSsMYkp3TC4lJy6o1qMs4RSnE9I9egVu,high_sensitivity
+X-API-Key: djTjhHxeTQLvu-UBOFuTJ4NwQ0yUslaSK2XKluZNOgFvew,high_sensitivity
+Shared test account creds: user=qa_tester password=River@8554river,medium_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+Team sprint planning moved to Tuesday at 1:00 PM.,low_sensitivity
+Reminder: design review on Monday at 4:00 PM in Room B.,low_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJB0-EAugkAFQzWcfqhX30a3DdHNFCdris4FbOZTtaAo1h8P.FTGr1-pJy6G43rYA7G0stL_FjIwJIDumSK,high_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJi5W1-0594hjSNvJ2jLwRBrYyyAe1aEBRRjmHK-WqmrIp.2r521kWaQGM6y_h-ymfmN00b8ydPfOeVdAlO,high_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhricncN-setNgoP4NlIwW6RvcycAF8abK86JeyCqX5_GSi.QKsL9xoaFy2kunO1enyq5lgIldl8SjYt2eV,high_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYUdCAkA4wy1YKWoCZcbqgv4ke8-v_.TBPMBdv-AJ7IQtgzJFdaf0OEgnO-EhYE5qPyxyl,high_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+Please bring your notes to the quarterly retrospective meeting Thursday at 2:30 PM.,low_sensitivity
+"Personal contact: alex.lee41@example.org, phone +1-555-0160",medium_sensitivity
+"Grocery run tonight: buy olive oil, pasta, oatmeal.",low_sensitivity
+DATABASE_URL=postgres://dbowner:ue7jJTac63ucMtb9go69CFy@db.prod.example.net:3306/payments?sslmode=require,high_sensitivity
+Connect to staging server at 203.0.113.33 on port 9090,medium_sensitivity
+DATABASE_URL=postgres://dbowner:HUokQz2uX6z1CjTx62W@rds-main.example.org:3306/core_db?sslmode=require,high_sensitivity
+"Pick up milk, spinach, yogurt, pasta on the way home.",low_sensitivity
+"MASTER_KEY=1d17b5d4dab5aee2fb50a6a03c24209b
+MAILER_API_KEY=pat_prod_kUZaqvvJRJChfTlK7VWnxfSpZN3l",high_sensitivity
+Reminder: design review on Wednesday at 10:30 AM in Main Conference Room.,low_sensitivity
+API Key: vsk_live_SXGj3i5tyM0KFFEIDbugzt32NL,high_sensitivity
+"Pick up apples, yogurt, tomatoes, paper towels on the way home.",low_sensitivity
+IAM key AKIXCYWL9700LFQF5E8O secret GaBZhB8gn8AHkxv78JaYb3F1ROCzvHGVhkAkKHx0,high_sensitivity
+"MASTER_KEY=fcfd0eb516bac67d242641435a1714e0
+MAILER_API_KEY=vsk_live_Qfa9ausXJxekNEH8gQjxkB0VFYBM",high_sensitivity
+Locker passcode: 7440,medium_sensitivity
+Authorization: Bearer KEwNJieByefYthoMvo87qTe39eK27GzdShE6qbvqvW,high_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+Reminder: sprint planning on Friday at 10:30 AM in Zoom.,low_sensitivity
+Candidate phone number: +1-555-0150 (taylor.lee3@example.net),medium_sensitivity
+"AWS_ACCESS_KEY_ID=ASIXU3YF15Z08N10HLIN
+AWS_SECRET_ACCESS_KEY=m8qL5iNAXXZd9xJ972uHrueefIgjF0JDOleQYC39",high_sensitivity
+X-API-Key: WCnBVPp3cq3f3hZnVS3NBNY0ZKIMk-sK8G50i,high_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+Update the README with local setup instructions after release.,low_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+Use this service key for prod: vsk_live_3DBwGKGyqEAB5E8ZihSiR1hnDU6w7L,high_sensitivity
+"JWT_SECRET=301fadfab1d2ae9feb47eae46ec521c6
+REPO_TOKEN=hook_sec_9qYle8myOgHAMgBqceTWbEOacyju",high_sensitivity
+Alarm keypad code is 872032,medium_sensitivity
+"Personal contact: taylor.patel92@example.org, phone +1-555-0183",medium_sensitivity
+"JWT_SECRET=f405429135bbcbf69a2cafff9fab81ec
+HOOK_SECRET=pat_prod_OGtmJ4uX8ot8QB7zeIewEoWoZ95p",high_sensitivity
+Reminder: sprint planning on Friday at 9:00 AM in Floor 3 Lounge.,low_sensitivity
+Use this service key for prod: svc_key_6v65vmNyjsdlmOB2epGIi7dQ,high_sensitivity
+redis://:ez5FbLRhcJXRTyQ18kUx@rds-main.example.org:27017/0,high_sensitivity
+Emergency contact email sam.lee24@example.org and cell +1-555-0103,medium_sensitivity
+"Pick up yogurt, eggs, coffee beans, apples, tomatoes on the way home.",low_sensitivity
+"ENCRYPTION_KEY=a1748614f56eee129a7f541c268322b0
+REPO_TOKEN=vsk_live_FaGqGsYtpDnPDnkIM1eP1jVD9ekM",high_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_1nhNukrhWacWDKxf
+SYNTHETIC_KEY_jfM59MdNRXho8WUX
+-----END PRIVATE KEY-----",high_sensitivity
+Internal jump host: staging-db.vpc.local (192.0.2.34:22),medium_sensitivity
+SERVICE_API_KEY=vsk_live_0AzEJT9cyFS541odbJIqO3hMOBBkTDBFKQ,high_sensitivity
+Office door PIN: 1594,medium_sensitivity
+Account restore codes: 9808-5729 3755-8492,medium_sensitivity
+Conference room access pin 115285,medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_lvOVkvYXMB5oQjTf
+SYNTHETIC_KEY_TpMjZrvXsDuTnHUI
+-----END EC PRIVATE KEY-----",high_sensitivity
+Internal jump host: vpn-gw.office.internal (198.51.100.83:8080),medium_sensitivity
+Emergency contact email jamie.lee19@example.net and cell +1-555-0106,medium_sensitivity
+api_key=tok_live_4gc2DDVK9wBJBbEPvvfwkMP4g5,high_sensitivity
+IAM key AKIX05UQ9GYNSZ117R1Z secret 1e8Lj4DkFu21O9iSDalnsh58i6dfr9OT51Ue87JS,high_sensitivity
+api_key=svc_key_YVhnMIeO46NrMBUQLv9C5jHw,high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_wXK2VAFPHUF9jZuS
+SYNTHETIC_KEY_TNiVmMrncaizmX2A
+-----END EC PRIVATE KEY-----",high_sensitivity
+SSH bastion IP 192.0.2.243 hostname vpn-gw.office.internal,medium_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+Alarm keypad code is 5092,medium_sensitivity
+"Grocery run tonight: buy olive oil, tomatoes, spinach, milk.",low_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJR4bRRzL81jf1QD9Ma-P8uUU9KndPude8yzl93f2kXsW.jtZV65MwgxmCyrMfBxlOfG-RPT7HPfDfZt-RtpBKJ6,high_sensitivity
+X-API-Key: rRDxW4orACamfKbV-BepktOgEZLOvqgpvdvY8XNWOLfdcu2ei,high_sensitivity
+Reach me on my mobile +1-555-0180 or alex.patel86@example.com,medium_sensitivity
+"SIGNING_SECRET=5eb153ec86e660f0b9e776993caaf1ad
+HOOK_SECRET=vsk_live_DxL1jUGhWq0TYeykJXmhEFwIw004",high_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_0J3bKh6i2Vw0NJZl
+SYNTHETIC_KEY_a8Ia63wieCut7CCR
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+X-API-Key: 4bm11pD6Tr0GOhbxMl3Lwk5VSsykK92PRrAbXXa6PMaqZt9PBywq,high_sensitivity
+"Pick up apples, pasta, milk, coffee beans on the way home.",low_sensitivity
+Emergency contact email riley.garcia42@example.com and cell +1-555-0173,medium_sensitivity
+jwt_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzM3ViNY4PWkMsXBbef5jPxzDZ6tIut8Gy3SS7MQ.ivS-INeO73Mo7upm-mvRrMQmNYZSmRTJnDHhUspMO,high_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+X-API-Key: k9afj7Beofcy_NHTM80OCmQZscMHokcpak_Xw,high_sensitivity
+client_secret=IYx5IOfXQwPc-RzW9BaqGHLKCzXLGwbgA9h8jtDnEECSutZh2,high_sensitivity
+Book recommendation: Designing Data-Intensive Applications.,low_sensitivity
+SSH bastion IP 198.51.100.59 hostname staging-db.vpc.local,medium_sensitivity
+Alarm keypad code is 490694,medium_sensitivity
+"SIGNING_SECRET=9353f26b9a3245a88c937d892ecbef0d
+HOOK_SECRET=hook_sec_gCK2QXVng9LLw1PZ7AN1rSrpFAZ8",high_sensitivity
+"SIGNING_SECRET=def8e9a16d24575e4f6d7b0f31f003d9
+MAILER_API_KEY=mail_key_hPInRVkLUhY7gbtP7ySeQMgV0Lh8",high_sensitivity
+"SECRET_KEY=db07509a14c114f2fa30fe48275ef98b
+MAILER_API_KEY=vsk_live_olsZ7LnwhMepx4yfpARHeT9RlxOY",high_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+DB connection string: mysql://dbowner:8JcdVrrDXbq2oBaO@rds-main.example.org:27017/production?sslmode=require,high_sensitivity
+"MASTER_KEY=f8f98c7249f0ba3f9f9f10c4dce77241
+MAILER_API_KEY=hook_sec_veSC98VB568EwrzMQBFMtfzB29c8",high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJcQLE6ctaghMLmQbjVrLw2XNGe0WHT9k.aU762ESlRg1-BGAWuDHFxsUfFyDVR1oA_B25Z8xa,high_sensitivity
+Connect to staging server at 203.0.113.200 on port 5432,medium_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+Account restore codes: 3147-7172 3527-3658 3962-3712 8170-1715,medium_sensitivity
+Team roadmap sync moved to Friday at 9:00 AM.,low_sensitivity
+Please bring your notes to the roadmap sync meeting tomorrow at 9:00 AM.,low_sensitivity
+aws_access_key_id = AKIXMAQ3OKLMC1RBK9RX aws_secret_access_key = 406gnZi91SofSYYHaQd2ccsqQXxR5KhtjK03NPGo,high_sensitivity
+"Pick up olive oil, milk, pasta on the way home.",low_sensitivity
+"MASTER_KEY=d71e43a80d30332d85ca0c7ab809390b
+BILLING_API_KEY=hook_sec_FZyjaMMqxyZUpm3yOCB7PVmgyg5m",high_sensitivity
+Account restore codes: 5102-1423 2496-4750 1339-5415 1659-3870,medium_sensitivity
+Temp login password: Cobalt$646linden,medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_qEok2OoOlFBtIo79
+SYNTHETIC_KEY_8a00HcogFhemJZQe
+-----END EC PRIVATE KEY-----",high_sensitivity
+IAM key ASIXT3TA195EQ4PBGX25 secret kAtyVJEIHDIjdqKxPVrdKhwYKVMxA9zdpotfQ1hk,high_sensitivity
+IAM key AKIXWHHOLI54087WS1LO secret CFzI13alY9bgWghL5pxDRqr8hSzaMnwXidtehGVr,high_sensitivity
+Connect to staging server at 192.0.2.99 on port 9090,medium_sensitivity
+SSH bastion IP 198.51.100.194 hostname metrics-node.corp.local,medium_sensitivity
+aws_access_key_id = AKIX8AN2LM1CBHT94OZK aws_secret_access_key = kxzIpa0UGFXcrbNQcUYxyY21eFRTbUH4fKyZ1WAU,high_sensitivity
+"Shopping list: pasta, olive oil, tomatoes, eggs, spinach.",low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_8gOqY4d9n0Xv00kK
+SYNTHETIC_KEY_XR4bR6IIl92EtEfo
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"Pick up sourdough bread, olive oil, pasta, oatmeal, tomatoes on the way home.",low_sensitivity
+Please bring your notes to the architecture walkthrough meeting Thursday at 2:30 PM.,low_sensitivity
+"Shopping list: olive oil, apples, spinach.",low_sensitivity
+2FA emergency recovery code: 3507-5598,medium_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_z7k6CQwBgBye1UnW
+SYNTHETIC_KEY_eNGmWv7OjgpkjVe6
+-----END PRIVATE KEY-----",high_sensitivity
+"MASTER_KEY=28d564d20a2eaf22cdebe976d63607bb
+HOOK_SECRET=hook_sec_zHw8JRhDQiT88WCe3fDT7eNXtdvW",high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_zInjq5JzjuxZEOQp
+SYNTHETIC_KEY_Y7NEkXkSE4HNdc06
+-----END EC PRIVATE KEY-----",high_sensitivity
+"SIGNING_SECRET=ea22b8b695f27cd22a969748fa1ecc54
+HOOK_SECRET=mail_key_C72qFl41sNLjVHWGaub52Ztd26fE",high_sensitivity
+"def add_numbers(a: int, b: int) -> int:
+    return a + b",low_sensitivity
+Account restore codes: 4603-4012 9529-2117 9276-3611 7814-9897,medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_zLQpyvsXiL2F0HtT
+SYNTHETIC_KEY_InnSQ5iS8lHNSVIK
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"Pick up olive oil, paper towels, tomatoes, pasta on the way home.",low_sensitivity
+Temp login password: Cedar$7735quartz,medium_sensitivity
+Connect to staging server at 198.51.100.46 on port 22,medium_sensitivity
+"Shopping list: sourdough bread, tomatoes, milk.",low_sensitivity
+aws_access_key_id = AKIXJZ09OWGMF4LN5RGS aws_secret_access_key = k3a6vtnrWWOwC4400WGomPygueIHT28dJppTQOpQ,high_sensitivity
+X-API-Key: FKrACO4fGr7x8uaXUUDQweInBnr1vKKFvRdgYDh2Ca9mSiPk,high_sensitivity
+Voicemail PIN: 240755,medium_sensitivity
+"Pick up eggs, yogurt, paper towels, coffee beans, oatmeal, spinach on the way home.",low_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+"Shopping list: paper towels, coffee beans, olive oil, yogurt.",low_sensitivity
+Office door PIN: 366528,medium_sensitivity
+client_secret=pzXjYxaIf1lOuk_RQav_7RzjeP7eKuzDMcLXrBMsIbk5cvcMUQI,high_sensitivity
+"SIGNING_SECRET=19cd43bb0271c6646222781933bc3fd7
+BILLING_API_KEY=vsk_live_1ksxrvKDPgdUaK9gGaL9V5DuAw39",high_sensitivity
+Return library books before the end of the month.,low_sensitivity
+Internal jump host: vpn-gw.office.internal (192.0.2.70:9090),medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_R37WJ4RLYpI3t2xj
+SYNTHETIC_KEY_tGC36TeylVSwWDna
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Shopping list: olive oil, oatmeal, spinach.",low_sensitivity
+Staging portal password is Harbor@2574linden,medium_sensitivity
+postgresql+psycopg://appuser:7Thcrqj0aC6c5LVM@cluster0.example.net:27017/payments?sslmode=require,high_sensitivity
+Reminder: onboarding kickoff on Wednesday at 1:00 PM in Zoom.,low_sensitivity
+Office door PIN: 611360,medium_sensitivity
+"MFA recovery codes: 3001-8450, 2501-4475",medium_sensitivity
+IAM key ASIXYLUYHETKDUWTN5PE secret Bt5SDAAzbI7AUMspFhHJsUyyaY2CddZOugsDudTP,high_sensitivity
+Please bring your notes to the onboarding kickoff meeting Tuesday at 9:00 AM.,low_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJGM4pJvIqvilB2nZoOHNeUIVukr2bW.XS3UfkVOfSEZC5PdO9bjwyh6PWqf0MKE,high_sensitivity
+API Key: vsk_live_0nCkkngotJLxngfSBTxMxHq2EWG,high_sensitivity
+"Draft blog post outline: introduction, benchmarks, takeaways.",low_sensitivity
+Temp login password: Harbor#5171falcon,medium_sensitivity
+Connect to staging server at 203.0.113.100 on port 8080,medium_sensitivity
+Conference room access pin 8834,medium_sensitivity
+Reminder: quarterly retrospective on Monday at 2:30 PM in Main Conference Room.,low_sensitivity
+Authorization: Bearer Mdg1dhChqSnRaAgHNSA5GNsYFMX1-wAkJ6SEp,high_sensitivity
+Private endpoint: https://vpn-gw.office.internal:5432/admin,medium_sensitivity
+DB connection string: mongodb+srv://dbowner:rp1hAOE8zlphlNhPic9UTQi@pg-01.internal.example/vaultshare?retryWrites=true,high_sensitivity
+"Shopping list: pasta, eggs, sourdough bread, spinach, oatmeal.",low_sensitivity
+Reach me on my mobile +1-555-0152 or jamie.chen29@example.com,medium_sensitivity
+Office door PIN: 8673,medium_sensitivity
+Router admin passphrase: Harbor!1373maple,medium_sensitivity
+"Shopping list: spinach, milk, oatmeal.",low_sensitivity
+client_secret=Dkaj4tfpnfpR2xEwERS6Q1TWgiWiX50UBzeFVLoMXxv0NW6,high_sensitivity
+Candidate phone number: +1-555-0121 (morgan.smith62@example.net),medium_sensitivity
+aws_access_key_id = AKIX2KGA99UF1ZWW1UN2 aws_secret_access_key = sILLTQ8C3sHwx7pugbFtM8mkllWYsi8zI6zR9Dyh,high_sensitivity
+"Personal contact: jamie.chen61@example.com, phone +1-555-0195",medium_sensitivity
+"Grocery run tonight: buy tomatoes, oatmeal, coffee beans.",low_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_phTExIqqB9r4Eh0C
+SYNTHETIC_KEY_3BfQ0tveH30S5NXF
+-----END EC PRIVATE KEY-----",high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJQfNZTfjTOVugatxrilCJAbwfMuysyf55-KkyitFeBAEeqp.FNDiaz1y3CB0PMtMSElzuVO9YurYx7m_lXbU8nZ1e2,high_sensitivity
+Reach me on my mobile +1-555-0103 or morgan.kim53@example.com,medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_N1qS3sjV3XXLOQSO
+SYNTHETIC_KEY_9qzycRJlTnHW4PF0
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Personal contact: jordan.smith14@example.net, phone +1-555-0121",medium_sensitivity
+"-----BEGIN OPENSSH PRIVATE KEY-----
+SYNTHETIC_KEY_TGZsgR0BAq19Thve
+SYNTHETIC_KEY_XTuFrNFWRt5A5Xt0
+-----END OPENSSH PRIVATE KEY-----",high_sensitivity
+"SIGNING_SECRET=31e614a8efe2e559f439bd1c9c510e2a
+REPO_TOKEN=hook_sec_MPsrXacrKdsAOapvr1PVjfq9mKfn",high_sensitivity
+Private endpoint: https://jenkins-ci.intranet.example:8080/admin,medium_sensitivity
+"AWS_ACCESS_KEY_ID=ASIX0F7IA41SASCEBFE5
+AWS_SECRET_ACCESS_KEY=ZJrpkgpNUexaCXQyHzG76vLSUUGzFEXmLwsLzxxt",high_sensitivity
+"Backup verification codes: 3099-7054, 8758-2034, 1290-8324, 7062-7832",medium_sensitivity
+"SIGNING_SECRET=2a18b3679b0b9a358fedea7a9843fec6
+REPO_TOKEN=pat_prod_uPhCthRRVDXEzosF3WdVqtyBy4qT",high_sensitivity
+client_secret=0g9O1TBU9rZIEBUr21f4pDNyb2lnZv4Sra8fUFWSPFYfoStLE,high_sensitivity
+"-----BEGIN PRIVATE KEY-----
+SYNTHETIC_KEY_7rNy8H6h8l7qgATt
+SYNTHETIC_KEY_LFxJpRa5HSUPwePu
+-----END PRIVATE KEY-----",high_sensitivity
+Staging portal password is Falcon$7344linden,medium_sensitivity
+Conference room access pin 384930,medium_sensitivity
+"AWS_ACCESS_KEY_ID=ASIXMOMYVUXT9KLS1QCW
+AWS_SECRET_ACCESS_KEY=C71N5ALz4evtOSLy3W6UGBk0hopUUnyf6DdVG9gM",high_sensitivity
+IAM key ASIXT3NUPUY0ZIA9AU87 secret dv01Ysi084pZdi7Rxb7xRPeZ1bweeJYjlUURszuW,high_sensitivity
+Staging portal password is River!2190maple,medium_sensitivity
+Internal jump host: metrics-node.corp.local (198.51.100.91:8080),medium_sensitivity
+"const greeting = 'Hello, world!';
+console.log(greeting);",low_sensitivity
+Conference room access pin 845134,medium_sensitivity
+"MFA recovery codes: 6467-2939, 6906-2389",medium_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_vJnOng0wVJY08YMN
+SYNTHETIC_KEY_b5ZqlRtva1JyiNbU
+-----END EC PRIVATE KEY-----",high_sensitivity
+DB connection string: mongodb+srv://appuser:j63pul4RgYDThTYQoz@cluster0.example.net/core_db?retryWrites=true,high_sensitivity
+Call the dentist on Tuesday afternoon to reschedule the checkup.,low_sensitivity
+Guest WiFi password: Falcon!2384amber,medium_sensitivity
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ6PbWF-MxEBqR-0xUbqLjDSwdxO9dsOemOWMkuu2ZrSx.L0aHxFv6gjom5N1HIJWhDe07Etx04MWvTb0o2joi,high_sensitivity
+"Shopping list: spinach, oatmeal, pasta.",low_sensitivity
+Team architecture walkthrough moved to Thursday at 2:30 PM.,low_sensitivity
+Team sprint planning moved to Tuesday at 2:30 PM.,low_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+"Personal contact: taylor.smith75@example.org, phone +1-555-0184",medium_sensitivity
+Please bring your notes to the design review meeting Wednesday at 10:30 AM.,low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_mgotsVDQ5nPulykj
+SYNTHETIC_KEY_PuGDKzToq5ZwsTZt
+-----END RSA PRIVATE KEY-----",high_sensitivity
+"Shopping list: paper towels, sourdough bread, yogurt, oatmeal, pasta.",low_sensitivity
+X-API-Key: sYB0aqjbPWfD6jOJMWgrrTDki9h3JxuUJOPzu1csKK4dTieejH8p,high_sensitivity
+2FA emergency recovery code: 4478-1185,medium_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+api_live_KzUHr1iRF83rNTAw1W0rFsMhfQ9b5acjtNK2,high_sensitivity
+"Pick up spinach, eggs, pasta, tomatoes, paper towels, olive oil on the way home.",low_sensitivity
+Alarm keypad code is 5634,medium_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+Temp login password: Cobalt$8138quartz,medium_sensitivity
+"Pick up pasta, coffee beans, apples on the way home.",low_sensitivity
+Please bring your notes to the sprint planning meeting Monday at 2:30 PM.,low_sensitivity
+"MFA recovery codes: 1750-8259, 5544-2450, 3713-1406, 6060-3028",medium_sensitivity
+mongodb+srv://appuser:MEVNinGqUcp3aGBmsDPI3@pg-01.internal.example/vaultshare?retryWrites=true,high_sensitivity
+Candidate phone number: +1-555-0116 (jordan.smith41@example.org),medium_sensitivity
+IAM key ASIXTIXC7URVQT3G8CD3 secret VxEOfY34NajjGyJmQtJ4s6A8vfa9zhswIdRYw11o,high_sensitivity
+Router admin passphrase: Linden$1943summit,medium_sensitivity
+2FA emergency recovery code: 3584-8179,medium_sensitivity
+IAM key AKIX5DMCDSODBZL83K88 secret EmyhmbAv1PBRKEmIu9XWLjY65Z3Bjvdoi0bdqzg7,high_sensitivity
+Guest WiFi password: Maple$2352quartz,medium_sensitivity
+"AWS_ACCESS_KEY_ID=AKIX5506RR5PCXA5S00I
+AWS_SECRET_ACCESS_KEY=72GQMATDPNjZ3Ma5FDEkUturFIxYeBJfEt8UbzcI",high_sensitivity
+"Backup verification codes: 9804-2743, 7258-5216",medium_sensitivity
+"AWS_ACCESS_KEY_ID=ASIX4K00ILU6VFUA9BQ1
+AWS_SECRET_ACCESS_KEY=cGDXYCoIaT6isOfDsR1UbCV2zWwCN1e3ucAq6HXW",high_sensitivity
+Voicemail PIN: 200664,medium_sensitivity
+Authorization: Bearer oMQayY4Nv8YDvmgMeYmKOqAUCpZdtB9Wt4XjtvxaLRdG12Bmm,high_sensitivity
+2FA emergency recovery code: 3106-3400,medium_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_K9hZSrSKqWNyDLzE
+SYNTHETIC_KEY_rVgpEMigdeQ8xQjM
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+Account restore codes: 6290-9847 6989-2579,medium_sensitivity
+postgresql://appuser:h4uUEeIp6iY0kbgsHy@db.prod.example.net:5432/payments?sslmode=require,high_sensitivity
+Shared test account creds: user=qa_tester password=Falcon@3637cobalt,medium_sensitivity
+client_secret=2vXMTxCgQawOZJxg5F0VAqmh2n0mvWcORh5DLG9aVJB,high_sensitivity
+Account restore codes: 9096-7259 3133-8066 4385-4531 5636-4102,medium_sensitivity
+"Grocery run tonight: buy pasta, oatmeal, paper towels, tomatoes.",low_sensitivity
+Conference room access pin 968209,medium_sensitivity
+Router admin passphrase: Quartz$1530cedar,medium_sensitivity
+"AWS_ACCESS_KEY_ID=ASIX77TNQETMNI3GOM67
+AWS_SECRET_ACCESS_KEY=Y4R0gGPtGJGyHmtBm6AAfbgILs9VVRGc6tK3HNTH",high_sensitivity
+SSH bastion IP 198.51.100.82 hostname bastion-01.corp.internal,medium_sensitivity
+"MFA recovery codes: 6567-3325, 4982-8906, 4442-5333",medium_sensitivity
+"Shopping list: oatmeal, pasta, sourdough bread, spinach.",low_sensitivity
+mongodb+srv://vault_svc:fkD5et3BYjDb6ho2E7@pg-01.internal.example/core_db?retryWrites=true,high_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Router admin passphrase: Harbor@2981amber,medium_sensitivity
+"Backup verification codes: 4616-4150, 9297-1473, 7965-3143",medium_sensitivity
+Locker passcode: 568001,medium_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJLPfE3-znyBMeJd7EwMQZTZaGy-Qi5clkFvDfTBq.ci31V7s4NWqu5u_Wj2QZdjocqTB_7cwTFF23h,high_sensitivity
+Shared test account creds: user=qa_tester password=Cedar$2543cedar,medium_sensitivity
+Emergency contact email taylor.garcia40@example.org and cell +1-555-0152,medium_sensitivity
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJOBbNmLyTnWZeg3luDq3HOMNLw2N0TtNfi.phxjyMKBFI67lksl1N38FmyJPAFTCkKYo,high_sensitivity
+git checkout -b feature/cleanup && pytest -q,low_sensitivity
+DATABASE_URL=postgresql+psycopg://analytics:OzphKiF3jk5Gz8N2@cluster0.example.net:5432/production?sslmode=require,high_sensitivity
+"JWT_SECRET=c0fae27aa8103d0685faeffa072ece25
+HOOK_SECRET=mail_key_F7Axxh4pHVhssnTJns5NZcCMEwMu",high_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+Shared test account creds: user=qa_tester password=Summit@7894falcon,medium_sensitivity
+Conference room access pin 955116,medium_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_NNiHJqy11m755vke
+SYNTHETIC_KEY_QuHu9D4vkJzK1nGW
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Return library books before the end of the month.,low_sensitivity
+SSH bastion IP 192.0.2.109 hostname bastion-01.corp.internal,medium_sensitivity
+Reminder: design review on Friday at 4:00 PM in Zoom.,low_sensitivity
+Use this service key for prod: tok_live_lZLbm4xmsGCwau4y9izUy4m1tYPjJtmS,high_sensitivity
+"MFA recovery codes: 6444-4246, 9740-2286, 8629-3159",medium_sensitivity
+DB connection string: redis://:gBKcrAnCxmDh74zYRTaxnr@cluster0.example.net:6379/0,high_sensitivity
+Router admin passphrase: Linden$6687cedar,medium_sensitivity
+Router admin passphrase: Quartz@5090linden,medium_sensitivity
+DATABASE_URL=redis://:Ll1Mjhyqljbm1xGR8nAdAd@db.prod.example.net:6379/0,high_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+"ENCRYPTION_KEY=b55de926ae9975cace186be883845a0e
+REPO_TOKEN=hook_sec_oVT9gdxMvcOhsTC8X9J3MHKvrWSP",high_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ14VB0eRbTcelqe06ACzuyhaUeVc2wGsRMs7y0bkoVY2sO.R6YUx8JJhaMI8tV5wAPGko1mlZ227_DJsegU,high_sensitivity
+Reach me on my mobile +1-555-0135 or riley.chen32@example.net,medium_sensitivity
+Check the weather forecast before Saturday morning hike.,low_sensitivity
+Emergency contact email casey.nguyen17@example.net and cell +1-555-0138,medium_sensitivity
+Guest WiFi password: Quartz!325harbor,medium_sensitivity
+Connect to staging server at 203.0.113.7 on port 5432,medium_sensitivity
+"ENCRYPTION_KEY=e39b09658a7ecc1c414caa250af242d9
+HOOK_SECRET=hook_sec_9vxXYTa5SJvWKZWoCil5IHyVi0qe",high_sensitivity
+Authorization: Bearer SflafiCuYK3dkAZ6fhnUl49PRqONcs9FWT2DJ7TLxboW,high_sensitivity
+DB connection string: redis://:1f0KIhiE9TvMcZttYs1@db.prod.example.net:6379/0,high_sensitivity
+API Key: api_live_XuImnF1gpuDSD8cOQ4ErLxgNrw5giU,high_sensitivity
+client_secret=PT5ytdaXX7xpfA_vmQo4Z1kkAguJmnI8hnwlzuyDe0PxentM-gI_,high_sensitivity
+"Pick up spinach, oatmeal, apples, sourdough bread on the way home.",low_sensitivity
+Team architecture walkthrough moved to Thursday at 10:30 AM.,low_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+Alarm keypad code is 2713,medium_sensitivity
+"Shopping list: pasta, oatmeal, olive oil, apples, sourdough bread.",low_sensitivity
+Voicemail PIN: 337943,medium_sensitivity
+SSH bastion IP 203.0.113.159 hostname staging-db.vpc.local,medium_sensitivity
+Candidate phone number: +1-555-0187 (riley.patel68@example.org),medium_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJcGvCBxFrbCqe5sGIfrohxIvRqVX2mMi2TIqXsw_80WaP_8.oUnoLJD0vf2B8AC2bi3tVFQwoBWWStLKci-_KZ,high_sensitivity
+Voicemail PIN: 6909,medium_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+Private endpoint: https://staging-db.vpc.local:9090/admin,medium_sensitivity
+IAM key AKIXE7GA2IZ5P3VOB5AP secret z1tphgkipftzkMubdytzuxZhmUKEUxhdCzEzo2q7,high_sensitivity
+"AWS_ACCESS_KEY_ID=ASIX1ELOU83G47RRBEFQ
+AWS_SECRET_ACCESS_KEY=13CY5dGJQIbJu4Xej0vxHkLlhWt1Sqf2xZsGkxcm",high_sensitivity
+Voicemail PIN: 4638,medium_sensitivity
+Office door PIN: 564308,medium_sensitivity
+Shared test account creds: user=qa_tester password=Summit$6171cedar,medium_sensitivity
+SSH bastion IP 198.51.100.43 hostname staging-db.vpc.local,medium_sensitivity
+Staging portal password is Quartz@9308falcon,medium_sensitivity
+Guest WiFi password: Amber@209falcon,medium_sensitivity
+"SIGNING_SECRET=6fc1413da1659758b791a9a081249c8b
+BILLING_API_KEY=hook_sec_KRE3skrugjZmEaWY4VclvQ0oBR4g",high_sensitivity
+Remember to water the plants before leaving for the weekend.,low_sensitivity
+Happy birthday! Hope you have a wonderful celebration tonight.,low_sensitivity
+Authorization: Bearer CtPco5qqHc8CzB9Zr0IAG8YOtMd_nQshp_JvImRfP8b,high_sensitivity
+Please bring your notes to the onboarding kickoff meeting Friday at 10:30 AM.,low_sensitivity
+Account restore codes: 7272-1530 3513-8371 7077-7095,medium_sensitivity
+access_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJHpOlVAgOwDQ4klzvk_Cwu_uxWBUMKnX7q9.9acsbi4a_nuX806GKKgDjq4pqtKKneuEF5S0gPc,high_sensitivity
+Candidate phone number: +1-555-0142 (sam.smith52@example.org),medium_sensitivity
+SERVICE_API_KEY=vsk_test_E7EJpZVBnQFKrJhLYeYq207indC,high_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+DATABASE_URL=postgresql://appuser:FEYqkPIFCUJ95DNq@cluster0.example.net:3306/vaultshare?sslmode=require,high_sensitivity
+"-----BEGIN EC PRIVATE KEY-----
+SYNTHETIC_KEY_QjJY7ktWSNrwQuDB
+SYNTHETIC_KEY_WEgOfrZ3mTMT30NY
+-----END EC PRIVATE KEY-----",high_sensitivity
+"Pick up sourdough bread, coffee beans, milk on the way home.",low_sensitivity
+items = [x for x in values if x > 0],low_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+Private endpoint: https://bastion-01.corp.internal:9090/admin,medium_sensitivity
+Router admin passphrase: Maple@2342linden,medium_sensitivity
+Guest WiFi password: Cedar#9467cobalt,medium_sensitivity
+Office door PIN: 433775,medium_sensitivity
+"MFA recovery codes: 5190-8759, 7287-9831",medium_sensitivity
+"Grocery run tonight: buy apples, olive oil, paper towels.",low_sensitivity
+"Pick up spinach, yogurt, tomatoes on the way home.",low_sensitivity
+"JWT_SECRET=b62f8f23932b8dd75ad2ca3119d04819
+REPO_TOKEN=hook_sec_lm5ofJc9Dcft8U7FtywiPu3FFWbX",high_sensitivity
+client_secret=sc7VUKdEkd_ZNsfG2rir2ahlLjCZqSFZ3vfj7jF_XpCOn,high_sensitivity
+"Flight lands around 6pm, grab a taxi from terminal 2.",low_sensitivity
+Please bring your notes to the architecture walkthrough meeting Thursday at 1:00 PM.,low_sensitivity
+Guest WiFi password: Amber$9834linden,medium_sensitivity
+"for index in range(10):
+    print(index * 2)",low_sensitivity
+Locker passcode: 8673,medium_sensitivity
+DB connection string: postgresql+psycopg://admin:QZCfQg1XatJxCE7yVsqN@rds-main.example.org:6379/core_db?sslmode=require,high_sensitivity
+2FA emergency recovery code: 3100-4842,medium_sensitivity
+Authorization: Bearer o9DzalGJGvhGqIYqCyEpvXR53EqyYoSZAwISqszVvJlu,high_sensitivity
+"Shopping list: eggs, tomatoes, oatmeal.",low_sensitivity
+Team quarterly retrospective moved to Wednesday at 2:30 PM.,low_sensitivity
+"SECRET_KEY=26354be6efa9a1b0950676654e423988
+HOOK_SECRET=mail_key_08wVf4fRde5Cs1r4otGofdOW76kH",high_sensitivity
+"SELECT category, COUNT(*) FROM products GROUP BY category;",low_sensitivity
+"-----BEGIN RSA PRIVATE KEY-----
+SYNTHETIC_KEY_R9kjQN1o5SH7Amd8
+SYNTHETIC_KEY_yyGADtSseRPmTKeU
+-----END RSA PRIVATE KEY-----",high_sensitivity
+Reach me on my mobile +1-555-0119 or jamie.patel89@example.net,medium_sensitivity
+"function formatDate(d) { return d.toISOString().slice(0, 10); }",low_sensitivity
+"Lunch spots nearby: Thai kitchen, noodle bar, or sandwich shop.",low_sensitivity
+aws_access_key_id = AKIXA882JOZIBP9OF9SV aws_secret_access_key = ebZfe9h39pO9NkYmzoDzalp4tFyWR4w7UEqMAO2R,high_sensitivity
+DATABASE_URL=mongodb+srv://admin:wuLmGWVmf0P78yELFdPyS@rds-main.example.org/core_db?retryWrites=true,high_sensitivity
+DATABASE_URL=postgresql+psycopg://admin:W1uzOQBmNmv11PE6BpAjWZUG@pg-01.internal.example:27017/vaultshare?sslmode=require,high_sensitivity
+"Grocery run tonight: buy eggs, coffee beans, oatmeal.",low_sensitivity
+"SECRET_KEY=1f0c3015873f924ad0202328fbb125f2
+MAILER_API_KEY=hook_sec_LFrAZTGO8pUedvTMYeVSaUfK4wQQ",high_sensitivity

@@ -4,6 +4,7 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, Form, HTTPException, Request, Response, status
 from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.templating import Jinja2Templates
+from pydantic import BaseModel
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
@@ -13,6 +14,7 @@ from app.auth import (
     set_csrf_cookie,
     validate_csrf_token,
 )
+from app.classifier import classify_text
 from app.crypto import decrypt_secret, encrypt_secret, generate_share_token, hash_token
 from app.db import get_db
 from app.models import AuditEvent, Note, User, utc_now
@@ -28,6 +30,10 @@ EXPIRY_OPTIONS: dict[str, timedelta] = {
     "24h": timedelta(hours=24),
     "7d": timedelta(days=7),
 }
+
+
+class ClassifyRequest(BaseModel):
+    text: str
 
 
 def ensure_utc(value: datetime) -> datetime:
@@ -113,6 +119,14 @@ def render_unavailable(request: Request) -> HTMLResponse:
     return response
 
 
+@router.post("/api/classify")
+def classify_secret_text(
+    payload: ClassifyRequest,
+    current_user: User = Depends(get_current_user),
+) -> dict[str, object]:
+    return classify_text(payload.text)
+
+
 @router.get("/dashboard", response_class=HTMLResponse)
 def dashboard_page(
     request: Request,
@@ -127,7 +141,6 @@ def create_note(
     request: Request,
     plaintext: str = Form(...),
     expiry: str = Form(...),
-    sensitivity_label: str | None = Form(None),
     csrf_token: str | None = Form(None),
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
@@ -153,7 +166,8 @@ def create_note(
             error="Invalid expiry selection.",
         )
 
-    cleaned_label = sensitivity_label.strip()[:100] if sensitivity_label and sensitivity_label.strip() else None
+    classification = classify_text(plaintext)
+    predicted_label = str(classification["label"])
     encrypted_payload, wrapped_dek = encrypt_secret(plaintext)
     raw_token, token_hash = generate_share_token()
     now = utc_now()
@@ -164,7 +178,7 @@ def create_note(
         encrypted_payload=encrypted_payload,
         wrapped_dek=wrapped_dek,
         expires_at=now + expiry_delta,
-        sensitivity_label=cleaned_label,
+        sensitivity_label=predicted_label,
     )
     db.add(note)
     db.flush()
